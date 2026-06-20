@@ -1,67 +1,69 @@
 import React from 'react';
 import { Swiper, SwiperSlide } from 'swiper/react';
-import { Autoplay, Pagination } from 'swiper/modules';
-import { Quote } from 'lucide-react';
+import { Autoplay } from 'swiper/modules';
 import 'swiper/css';
-import 'swiper/css/pagination';
 
 const Testimonials = () => {
   const testimonials = [
     {
-      name: "Rahul Sharma",
-      location: "New Delhi",
-      text: "SKF Decor transformed my living room completely. The quality of the Royal Sofa Set is exceptional and the finishing is top-notch. Highly recommended!"
+      text: "\"SKF Decor's Leather Sofa Set redefines luxury. The craftsmanship is impeccable, and the quality is outstanding. It perfectly complements my living room, adding a touch of elegance. I'm extremely satisfied with my purchase and would highly recommend SKF Decor to anyone seeking premium furniture.\"",
+      name: "Rajesh Sharma",
+      location: "Mumbai"
     },
     {
-      name: "Priya Singh",
-      location: "Gurgaon",
-      text: "We hired SKF for our entire villa interior designing. Their team was professional and delivered everything on time. The customized beds are extremely comfortable."
+      text: "\"The Fabric Sofa from SKF Decor exceeded my expectations. The design is modern yet comfortable, making it a perfect fit for my home. The attention to detail and quality of materials are truly commendable. I'm thrilled with my purchase!\"",
+      name: "Anjali Kapoor",
+      location: "Delhi"
     },
     {
-      name: "Amit Patel",
-      location: "Dubai, UAE",
-      text: "I ordered a custom dining table and it was shipped to Dubai flawlessly. The craftsmanship and attention to detail in the carved wood is truly luxurious."
-    },
-    {
-      name: "Neha Gupta",
-      location: "Noida",
-      text: "The interior services provided by SKF Decor were phenomenal. They understood our modern aesthetic and delivered a space that feels both elegant and cozy."
+      text: "\"The L Shape Sofa Set from SKF Decor is a masterpiece. It fits perfectly into my space, maximizing both style and comfort. The plush cushions and fine upholstery make it an absolute delight. I couldn't be happier with my choice!\"",
+      name: "Rakesh Singhani",
+      location: "Bangalore"
     }
   ];
 
   return (
-    <section className="py-16 md:py-20 bg-white">
-      <div className="container mx-auto px-4 lg:px-8">
-        <div className="text-center mb-12">
-          <h4 className="text-primary font-semibold uppercase tracking-wider mb-2">Testimonials</h4>
-          <h2 className="text-3xl md:text-4xl font-bold text-black uppercase">What Our Clients Say</h2>
-        </div>
+    <div className="testimonials-area float-left w-full m-0 relative py-[50px] bg-[#fff]">
+      <div className="container mx-auto px-[15px] xl:max-w-[1320px] lg:max-w-[1140px] md:max-w-[720px] sm:max-w-[540px]">
+        <div className="flex flex-wrap items-center mx-[-15px]">
+          
+          <div className="w-full lg:w-1/2 px-[15px]">
+            <img 
+              src="https://www.skfdecor.com/designer/images/tes-vct.png" 
+              className="w-full max-w-[80%] mx-auto block mb-8 lg:mb-0" 
+              alt="Testimonials" 
+            />
+          </div>
 
-        <div className="max-w-4xl mx-auto">
-          <Swiper
-            modules={[Autoplay, Pagination]}
-            spaceBetween={30}
-            slidesPerView={1}
-            pagination={{ clickable: true }}
-            autoplay={{ delay: 5000, disableOnInteraction: false }}
-            className="pb-12"
-          >
-            {testimonials.map((testimonial, index) => (
-              <SwiperSlide key={index}>
-                <div className="text-center px-4 md:px-12">
-                  <Quote size={48} className="text-gray-200 mx-auto mb-6" />
-                  <p className="text-lg md:text-xl text-gray-600 italic mb-8 leading-relaxed">
-                    "{testimonial.text}"
-                  </p>
-                  <h3 className="text-xl font-bold text-black">{testimonial.name}</h3>
-                  <p className="text-primary">{testimonial.location}</p>
-                </div>
-              </SwiperSlide>
-            ))}
-          </Swiper>
+          <div className="w-full lg:w-1/2 px-[15px]">
+            <div className="testimonials_bx bg-white shadow-[0_5px_30px_rgba(0,0,0,0.05)]">
+              <div className="title">Testimonials</div>
+              <div className="sub-heading">What Our Client Say</div>
+              
+              <Swiper
+                modules={[Autoplay]}
+                autoplay={{ delay: 5000, disableOnInteraction: false }}
+                spaceBetween={30}
+                slidesPerView={1}
+                className="testimonials mySwiper"
+              >
+                {testimonials.map((test, idx) => (
+                  <SwiperSlide key={idx}>
+                    <div className="test-bx">
+                      <div className="cmt">{test.text}</div>
+                      <div className="name">{test.name}</div>
+                      <div className="des">{test.location}</div>
+                    </div>
+                  </SwiperSlide>
+                ))}
+              </Swiper>
+
+            </div>
+          </div>
+
         </div>
       </div>
-    </section>
+    </div>
   );
 };
 

@@ -6,6 +6,7 @@ import Testimonials from '../components/Testimonials';
 import AwardsGallery from '../components/AwardsGallery';
 import LatestBlogs from '../components/LatestBlogs';
 import FooterCTA from '../components/FooterCTA';
+import Footer from '../components/Footer';
 
 const Home = () => {
   const sofaSets = [
@@ -56,118 +57,51 @@ const Home = () => {
     <div className="w-full">
       <HeroSlider />
       
-  {/* About SKF Section */}
-<section className="bg-white py-16 lg:py-20">
-  <div className="max-w-[1400px] mx-auto px-4 lg:px-8">
+      {/* About SKF Section */}
+      <div className="welcomeSection float-left w-full m-0 relative py-[60px] bg-[url('https://www.skfdecor.com/designer/images/bg/abt-bg.webp')] bg-center bg-cover z-[1]">
+        <div className="absolute top-0 left-0 w-full h-full z-[-1] bg-[rgba(243,243,243,0.9)]"></div>
+        <div className="container mx-auto px-[15px] xl:max-w-[1320px] lg:max-w-[1140px] md:max-w-[720px] sm:max-w-[540px]">
+          <div className="flex flex-wrap mx-[-15px]">
+            <div className="w-full px-[15px]">
+              <div className="content-bx animate-[fadeInLeft_1s_both]">
+                <div className="title_1">India & UAE’s Trusted Luxury Interior & Furniture Brand</div>
+                <p>We design interiors that don’t just look beautiful  they define your lifestyle.  
+      From complete interior solutions to customized furniture, we deliver luxury, comfort, and elegance in every detail.</p>
+                <h1 className="title_1">Furniture Manufacturers in Delhi</h1>
+                <div className="scroll-bars">
+                  <p>Stepping into a beautifully designed room just feels right, doesn't it? That’s exactly the vibe we try to create at SKF Decor Pvt. Ltd. We've built our name as leading <strong>Furniture Manufacturers in Delhi</strong>, but honestly, we see ourselves as a premium brand delivering complete lifestyle experiences. With over <strong>17+ years</strong> in the business and more than <strong>7000+ satisfied clients</strong>, we know a thing or two about turning bare spaces into something spectacular. We aren't just putting chairs and tables in a room. From sleek contemporary wall art and unique lighting fixtures to elegant textiles, we want your home to actually reflect who you are. Whether you love the charm of traditional setups or crave a crisp modern aesthetic, we’ve got a massive collection to bring your ideas to life with real comfort and luxury.</p>
 
-    <div className="w-full">
+                  <h2>Royal Sofa Set Suppliers in India</h2>
 
-      <h1 className="text-[28px] md:text-[34px] font-bold text-[#111] uppercase relative pb-5 mb-8">
-        Furniture Manufacturers in Delhi
+                  <p>Every single room has its own personality, and we completely get that. That’s why we source the absolute best materials—think solid wood, sturdy metal, and premium glass—to build pieces that really anchor a space. People often know us best as the chief <strong>Royal Sofa Set Suppliers in India</strong>, simply because we pour so much craftsmanship into our seating. But we do a lot more than just sofas. We’re talking stylish, energy-efficient lighting, ridiculously cozy living room rugs, and bedroom comforters that feel like pure luxury. And it’s the little things that pull a room together, right? We carry plenty of home accents like vases, candles, and picture frames so you can add those final, personal touches to your decor.</p>
 
-        <span className="absolute bottom-0 left-0 w-[70px] h-[3px] bg-[#d9232d]"></span>
-      </h1>
+                  <h3>Wooden Sofa Set Wholesale Suppliers in India</h3>
 
-      <div className="space-y-6 text-[#555] text-[16px] leading-[32px] font-normal">
+                  <p>Here is the truth: outfitting a beautiful space shouldn’t completely drain your bank account. We make sure our pricing stays affordable without ever cutting corners on how long the furniture lasts or how good it looks. Because we operate as top-notch <strong>Wooden Sofa Set Wholesale Suppliers in India</strong>, we can pass real, exceptional value straight to you. Customer service is huge for us, too. Our team of friendly experts knows the inventory inside and out and is genuinely happy to answer your questions to find the perfect fit for your home. Plus, we keep returns completely hassle-free. Why wait to get the space you’ve been dreaming of? Go ahead and browse our website today to discover endless possibilities for your home.</p>
 
-        <p>
-          Stepping into a beautifully designed room just feels right,
-          doesn't it? That’s exactly the vibe we try to create at
-          <strong> SKF Decor Pvt. Ltd.</strong> We've built our name as
-          leading <strong>Furniture Manufacturers in Delhi</strong>, but
-          honestly, we see ourselves as a premium brand delivering complete
-          lifestyle experiences.
-        </p>
+                  <h3>Customized Luxury Furniture & Interior Solutions</h3>
 
-        <p>
-          With over <strong>17+ years</strong> in the business and more
-          than <strong>7000+ satisfied clients</strong>, we know a thing
-          or two about turning bare spaces into something spectacular.
-          We aren't just putting chairs and tables in a room. From sleek
-          contemporary wall art and unique lighting fixtures to elegant
-          textiles, we want your home to actually reflect who you are.
-        </p>
+                  <p>Sometimes off-the-shelf just won’t cut it. We offer high-end customised furniture alongside full, start-to-finish interior solutions. Need a bespoke designer bed, a stunning dining setup, or an ultra-plush luxury sofa? We have you covered. From the very first concept sketch right through to final execution, our team ensures premium quality, modern aesthetics, and long-lasting durability.</p>
 
-        <h2 className="text-[24px] font-bold text-[#111] pt-4">
-          Royal Sofa Set Suppliers in India
-        </h2>
-
-        <p>
-          Every single room has its own personality, and we completely get
-          that. That’s why we source the absolute best materials—think
-          solid wood, sturdy metal, and premium glass—to build pieces that
-          really anchor a space.
-        </p>
-
-        <p>
-          People often know us best as the chief
-          <strong> Royal Sofa Set Suppliers in India</strong>, simply
-          because we pour so much craftsmanship into our seating.
-          But we do a lot more than just sofas.
-        </p>
-
-        <h2 className="text-[24px] font-bold text-[#111] pt-4">
-          Wooden Sofa Set Wholesale Suppliers in India
-        </h2>
-
-        <p>
-          Here is the truth: outfitting a beautiful space shouldn’t
-          completely drain your bank account. We make sure our pricing
-          stays affordable without ever cutting corners on how long the
-          furniture lasts or how good it looks.
-        </p>
-
-        <p>
-          Because we operate as top-notch
-          <strong> Wooden Sofa Set Wholesale Suppliers in India</strong>,
-          we can pass real, exceptional value straight to you.
-        </p>
-
-        <h2 className="text-[24px] font-bold text-[#111] pt-4">
-          Customized Luxury Furniture & Interior Solutions
-        </h2>
-
-        <p>
-          Sometimes off-the-shelf just won’t cut it. We offer high-end
-          customised furniture alongside full, start-to-finish interior
-          solutions. Need a bespoke designer bed, a stunning dining setup,
-          or an ultra-plush luxury sofa? We have you covered.
-        </p>
-
-        <p>
-          From the very first concept sketch right through to final
-          execution, our team ensures premium quality, modern aesthetics,
-          and long-lasting durability.
-        </p>
-
-        <p>
-          We specialize in both residential and commercial interiors.
-          You'll find our custom work breathing life into elegant homes,
-          busy cafés, high-end salons, corporate offices and luxury
-          jewellery showrooms.
-        </p>
-
-        <p>
-          While we proudly serve clients all over India, our footprint is
-          expanding globally. We are actively taking on projects and
-          delivering luxury interiors across
-          <strong>
-            {" "}Dubai, Abu Dhabi, the wider UAE, and other international
-            markets
-          </strong>.
-        </p>
-
+                  <p>We specialize in both residential and commercial interiors. You'll find our custom work breathing life into elegant homes, busy cafés, high-end salons, corporate offices and luxury jewellery showrooms. While we proudly serve clients all over India, our footprint is expanding globally. We are actively taking on projects and delivering luxury interiors across <strong>Dubai, Abu Dhabi, the wider UAE, and other international markets</strong>.</p>
+                </div>
+                <a href="/about-us" className="readMore_2 has-caret group" title="View More">
+                  View More <span className="btn_caret">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                      <path d="m12.14 8.753-5.482 4.796c-.646.566-1.658.106-1.658-.753V3.204a1 1 0 0 1 1.659-.753l5.48 4.796a1 1 0 0 1 0 1.506z"></path>
+                    </svg>
+                  </span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
-
-    </div>
-
-  </div>
-</section>
 
       {/* Product Carousels */}
       <ProductCarousel 
         title="Sofa Sets" 
-        description="Elevate your living space with our stunning Sofa Sets—where comfort meets sophistication. Designed to suit every lifestyle, our collection offers plush seating, durable craftsmanship, and styles that range from classic to contemporary."
+        description="Elevate your living space with our stunning Sofa Sets—where comfort meets sophistication. Designed to suit every lifestyle, our collection offers plush seating, durable craftsmanship, and styles that range from classic to contemporary. Whether you’re curling up with a book or entertaining guests, these sofas create the perfect centerpiece for any room. Sit back, relax, and enjoy in style."
         items={sofaSets} 
         theme="light" 
       />
@@ -202,6 +136,7 @@ const Home = () => {
       <LatestBlogs />
       
       <FooterCTA />
+      {/* <Footer/> */}
     </div>
   );
 };

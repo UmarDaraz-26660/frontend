@@ -300,3 +300,103 @@ body {
   from { opacity: 0; transform: translate3d(0, 100%, 0); }
   to { opacity: 1; transform: none; }
 }
+/* Cloned Custom Classes */
+.title_1 { margin: 0; color: var(--red); font-size: 30px; font-style: normal; font-weight: 700; line-height: 1.25; margin-bottom: 10px; }
+.readMore_2 {
+  min-width: 140px; height: 50px; line-height: 50px; display: inline-flex; align-items: center; justify-content: center; outline: 0; border: none; cursor: pointer; text-align: center; text-transform: uppercase; font-size: 14px; color: #fff; background: var(--red); position: relative; z-index: 1; vertical-align: middle; transition: color .5s; padding: 0 15px; margin-top: 10px; font-weight: 600;
+}
+.readMore_2:before {
+  content: ""; position: absolute; z-index: -1; top: 0; left: 0; right: 0; bottom: 0; background: #333; transform: scaleX(0); transform-origin: 0% 10% 0; transition: transform .5s ease-out;
+}
+.readMore_2:hover:before {
+  transform: scaleX(1); transition-timing-function: cubic-bezier(0.52, 1.64, 0.37, 0.66);
+}
+.readMore_2:hover { color: #fff; background: #555; }
+.readMore_2 .btn_caret { height: 50px; line-height: 50px; background: var(--dark-red); padding: 0 12px; position: absolute; top: 0; right: 0; display: flex; align-items: center; justify-content: center; }
+.readMore_2.has-caret { padding-right: 50px; }
+.welcomeSection p { margin-bottom: 10px; font-size: 15px; line-height: 28px; color: var(--black); text-align: justify; font-weight: 400; }
+.welcomeSection h2, .welcomeSection h3 { margin: 0; color: var(--red); font-size: 25px; font-style: normal; font-weight: 700; line-height: 1.25; margin-bottom: 10px; }
+
+.sec_bx { text-align: center; position: relative; max-width: 900px; margin: 0 auto; margin-bottom: 25px; }
+.sec_bx .sec_h { font-size: 25px; font-weight: 600; color: var(--dark); margin: 0 0 10px; }
+.sec_bx .sec_h span { color: var(--red); }
+.sec_bx p { font-size: 15px; font-weight: 400; color: #5a5a5a; margin-bottom: 0; }
+
+.c_bx { border: 1px solid #eee; text-align: center; margin-bottom: 25px; background: #f6f6f6; position: relative; }
+.c_bx .img_bx { position: relative; overflow: hidden; display: flex; justify-content: center; align-items: center; background: #fff; }
+.c_bx .img_bx img { width: 100%; height: auto; transition: transform 0.5s; }
+.c_bx .img_bx::before { content: ""; position: absolute; top: 0; left: 0; width: 100%; height: 100%; background-color: rgba(0, 0, 0, .3); z-index: 1; opacity: 0; transition: .4s; }
+.c_bx:hover .img_bx::before { opacity: 1; }
+.c_bx .des { font-size: 16px; color: var(--dark); padding: 15px 10px; font-weight: 600; transition: .4s; margin: 0; text-transform: uppercase; }
+.c_bx:hover .des { color: var(--red); }
+
+.ourBest .swiper-button-next, .ourBest .swiper-button-prev { line-height: 0; position: absolute; top: 50%; display: flex; align-items: center; justify-content: center; width: 27px; height: 45px; padding: 0; transform: translate(0, -50%); cursor: pointer; color: var(--red); border: 0; outline: 0; background: #fff; z-index: 9; transition: .3s; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+.ourBest .swiper-button-prev { left: 0; border-radius: 0 2px 2px 0; }
+.ourBest .swiper-button-next { right: 0; border-radius: 2px 0 0 2px; }
+.ourBest .swiper-button-next:hover, .ourBest .swiper-button-prev:hover { background: var(--red); color: #fff; border-color: var(--red); }
+.ourBest .swiper-button-next::after, .ourBest .swiper-button-prev::after { font-size: 16px; font-weight: bold; }
+/* Features Grid Classes */
+.skf-premium-interactive { float: left; width: 100%; padding: 50px 0; background: #fff; }
+.feat-card { position: relative; padding-bottom: 15px; border-bottom: 1px solid #f0f0f0; margin-bottom: 25px; transition: transform 0.3s; }
+.feat-card:hover { border-bottom-color: var(--red); transform: translateY(-5px); }
+.feat-card .feat-num { font-size: 50px; font-weight: 900; color: rgba(0,0,0,0.05); position: absolute; right: 0; top: -20px; transition: 0.3s; z-index: 0; }
+.feat-card.text-start .feat-num { right: auto; left: 0; }
+.feat-card:hover .feat-num { color: rgba(198, 38, 29, 0.1); }
+.feat-card .title4 { font-size: 19px; font-weight: 700; color: var(--black); transition: 0.3s; position: relative; z-index: 1; }
+.feat-card:hover .title4 { color: var(--red); }
+.feat-card p { font-size: 14px; color: #666; line-height: 1.6; margin: 10px 0 0; position: relative; z-index: 1; }
+.img-center-frame { position: relative; padding: 15px; z-index: 1; }
+.luxury-main-img { width: 100%; border-radius: 10px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); }
+.quote-banner { position: absolute; bottom: 15px; left: 50%; transform: translateX(-50%); background: var(--liner); color: #fff; padding: 15px 30px; border-radius: 30px; width: 85%; box-shadow: 0 10px 20px rgba(198,38,29,0.3); z-index: 2; text-align: center; }
+.quote-banner .quote { font-size: 18px; font-weight: 500; font-style: italic; margin: 0; line-height: 1.5; }
+
+.services_feature { float: left; width: 100%; padding: 40px 0; background: #fff; border-top: 1px solid #eee; border-bottom: 1px solid #eee; }
+.services_feature .counter-bx { padding: 20px 10px; transition: 0.3s; }
+.services_feature .counter-bx:hover { transform: translateY(-5px); }
+.services_feature .counter-bx img { width: 64px; height: 64px; margin-bottom: 15px; }
+.services_feature .counter-bx .title { font-size: 35px; font-weight: 700; color: var(--black); margin-bottom: 5px; }
+.services_feature .counter-bx p { font-size: 15px; color: #666; margin: 0; font-weight: 500; text-transform: uppercase; }
+/* Awards CSS */
+.achievement { float: left; width: 100%; margin: 0; padding: 50px 0; background: #fff; }
+.achievement .readMore_2 { min-width: 170px !important; }
+.vd_Bx { display: flex; align-items: center; justify-content: center; position: relative; margin-bottom: 25px; overflow: hidden; border: 1px solid #eee; border-radius: 12px; aspect-ratio: 4 / 3; }
+.vd_Bx::before { content: ""; position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0, 0, 0, .0); z-index: 1; transition: .4s; }
+.vd_Bx .video-btn { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); z-index: 2; width: 50px; height: 50px; display: flex; align-items: center; justify-content: center; color: #fff; background: var(--liner); border-radius: 100%; }
+.vd_Bx .video-btn svg { height: 20px; width: 20px; }
+.vd_Bx img { width: 100%; height: 100%; object-fit: cover; object-position: center; transition: .4s linear; }
+.vd_Bx:hover img { transform: scale(1.05); }
+.vd_Bx:hover::before { background: rgba(0, 0, 0, .3); }
+.video-text { text-align: center; margin-top: 14px; }
+.video-text .tt { font-size: 20px; font-weight: 600; color: #c82c23; line-height: 1.2; margin-bottom: 2px; }
+/* Testimonials & Footer CTA CSS */
+.testimonials_bx { border: 1px solid var(--black); padding: 30px; position: relative; z-index: 1; }
+.testimonials_bx::before { content: '”'; position: absolute; z-index: -1; top: 0; left: 0; font-size: 250px; color: var(--dark-red); opacity: .15; line-height: 250px; font-family: serif; }
+.testimonials_bx .title { font-size: 15px; color: var(--red); letter-spacing: 2px; font-weight: 700; font-style: italic; text-transform: uppercase; }
+.testimonials_bx .sub-heading { font-size: 28px; margin-bottom: 10px; font-weight: 700; color: var(--dark); }
+.testimonials_bx .test-bx .cmt { color: #666; margin-bottom: 10px; line-height: 28px; font-size: 15px; font-style: italic; }
+.testimonials_bx .test-bx .name { color: var(--dark); font-weight: 700; font-size: 16px; margin-top: 15px; }
+.testimonials_bx .test-bx .des { color: var(--red); font-weight: 500; font-size: 14px; }
+.webpule_quote { float: left; width: 100%; background: #282d32; display: block; overflow: hidden; padding: 15px 0; border-top: 1px solid #333; }
+.banner-contact { float: right; display: flex; align-items: center; justify-content: flex-end; }
+.banner-contact span { color: #fff; font-weight: 700; font-size: 20px; margin-right: 20px; display: inline-block; }
+.banner-content h4 { float: left; margin-bottom: 0; color: #fff; font-size: 20px; max-width: 600px; line-height: 32px; text-align: left; padding: 7px 0; font-weight: 600; }
+.call-us { color: #fff; font-weight: 700; font-size: 20px; margin-right: 20px; display: inline-flex; align-items: center; transition: color 0.3s; }
+.call-us:hover { color: var(--red); }
+.call-us svg { display: inline-block; width: 22px; height: 22px; text-align: center; line-height: 24px; margin-right: 5px; }
+/* Blog CSS */
+.homeBlog { float: left; width: 100%; padding: 50px 0; margin: 0; background: #eee; }
+.homeBlog .title_2 { color: var(--red); }
+.singleBlog { float: left; width: 100%; margin: 0; padding: 0; transform: translate3d(0, 0, 0); transition: all .2s; margin-bottom: 15px; position: relative; z-index: 1; }
+.singleBlog a { display: block; }
+.singleBlog .image { background-position: center; background-size: cover; overflow: hidden; aspect-ratio: 89/55; }
+.singleBlog .image img { display: block; width: 100%; aspect-ratio: 89/55; object-fit: cover; object-position: center; }
+.singleBlog .entry { display: table; width: 100%; height: 80px; background: #fff; padding: 10px 15px; position: relative; }
+.singleBlog .blogTitle { display: table-cell; vertical-align: middle; }
+.singleBlog .blogTitle a { color: var(--black); display: block; padding-left: 10px; margin: 0; font-size: 18px; line-height: 25px; font-weight: 600; text-decoration: none; transition: color 0.3s; }
+.singleBlog:hover .blogTitle a { color: var(--red); }
+.singleBlog .showMore { background-color: #fff; position: absolute; padding: 0 15px 15px 15px; left: 0; top: 100%; width: 100%; transform: scale(1, 0); transform-origin: 50% 0; transition: all .2s; text-align: center; box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1); z-index: 0; }
+.singleBlog:hover .showMore { transform: scale(1, 1); }
+.singleBlog:hover { color: initial; transform: translate3d(0, -20px, 0); z-index: 9; }
+.singleBlog .read-more { background: var(--red); text-align: center; padding: 10px; font-weight: 600; color: #fff; border-radius: 2px; transition: .4s all; transform: scale(0); display: block; text-transform: uppercase; }
+.singleBlog:hover .read-more { transform: scale(1); }
+.singleBlog .read-more:hover { color: #fff; background: var(--dark); }

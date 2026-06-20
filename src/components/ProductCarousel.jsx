@@ -7,54 +7,57 @@ import 'swiper/css/navigation';
 
 const ProductCarousel = ({ title, description, items, theme = 'light' }) => {
   return (
-    <div className={`py-10 md:py-14 ${theme === 'white' ? 'bg-white' : 'bg-gray-50'}`}>
-      <div className="container mx-auto px-4 lg:px-8">
+    <div className={`float-left w-full m-0 relative py-[50px] ${theme === 'white' ? 'bg-[#fff]' : 'bg-[#f6f6f6]'}`}>
+      <div className="container mx-auto px-[15px] xl:max-w-[1320px] lg:max-w-[1140px] md:max-w-[720px] sm:max-w-[540px]">
         
         {/* Section Header */}
-        <div className="text-center md:text-left mb-10 max-w-4xl mx-auto md:mx-0">
-          <h2 className="text-3xl font-bold text-black mb-4 uppercase">{title}</h2>
-          {description && (
-            <p className="text-gray-600 leading-relaxed text-sm md:text-base">
-              {description}
-            </p>
-          )}
+        <div className="sec_bx">
+          <div className="sec_h">{title}</div>
+          {description && <p>{description}</p>}
         </div>
 
         {/* Carousel */}
-        <div className="relative group">
-          <Swiper
-            modules={[Navigation]}
-            navigation
-            spaceBetween={20}
-            slidesPerView={1}
-            breakpoints={{
-              480: { slidesPerView: 2 },
-              768: { slidesPerView: 3 },
-              1024: { slidesPerView: 4 },
-              1280: { slidesPerView: 4 },
-            }}
-            className="px-4 py-2"
-          >
-            {items.map((item, index) => (
-              <SwiperSlide key={index}>
-                <Link to={item.link} className="block group/card">
-                  <div className="bg-white border border-gray-100 p-3 shadow-sm hover:shadow-md transition-shadow">
-                    <div className="overflow-hidden mb-3 flex items-center justify-center bg-gray-50 aspect-square">
-                      <img 
-                        src={item.image} 
-                        alt={item.name} 
-                        loading="lazy"
-                        className="w-full h-full object-cover transition-transform duration-500 group-hover/card:scale-110"
-                      />
-                    </div>
-                    <h3 className="text-center text-sm md:text-base font-bold text-black uppercase transition-colors group-hover/card:text-primary">
-                      {item.name}
-                    </h3>
-                  </div>
-                </Link>
-              </SwiperSlide>
-            ))}
-          </Swiper>
+        <div className="flex flex-wrap mx-[-15px]">
+          <div className="w-full px-[15px]">
+            <div className="ourBest relative">
+              <Swiper
+                modules={[Navigation]}
+                navigation={{
+                  nextEl: '.swiper-button-next',
+                  prevEl: '.swiper-button-prev',
+                }}
+                spaceBetween={20}
+                slidesPerView={1}
+                breakpoints={{
+                  480: { slidesPerView: 2 },
+                  768: { slidesPerView: 3 },
+                  1024: { slidesPerView: 4 },
+                  1280: { slidesPerView: 4 },
+                }}
+                className="mySwiper px-1"
+              >
+                {items.map((item, index) => (
+                  <SwiperSlide key={index}>
+                    <Link to={item.link} className="block" title={`${item.name} in Delhi`}>
+                      <div className="c_bx">
+                        <div className="img_bx aspect-square">
+                          <img 
+                            src={item.image} 
+                            alt={`${item.name} in Delhi`} 
+                            title={`${item.name} in Delhi`}
+                            loading="lazy"
+                          />
+                        </div>
+                        <h3 className="des">{item.name}</h3>
+                      </div>
+                    </Link>
+                  </SwiperSlide>
+                ))}
+              </Swiper>
+              <div className="swiper-button-next shadow-md border border-gray-100"></div>
+              <div className="swiper-button-prev shadow-md border border-gray-100"></div>
+            </div>
+          </div>
         </div>
 
       </div>
