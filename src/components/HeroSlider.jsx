@@ -13,19 +13,47 @@ const HeroSlider = () => {
   const slides = [
     {
       image: "https://www.skfdecor.com/uploaded-files/banner-image/Luxury-Furniture-Manufacturer30.jpg",
-      subtitle: "",
-      bgText: "",
-      title1: "",
-      title2: "",
-      link: "",
+    },
+    {
+      image: "https://www.skfdecor.com/uploaded-files/banner-image/Most-Trusted-Furniture-Manufacturer-&-Interior-Service-Provider-in-India51.jpg",
+    },
+    {
+      image: "https://www.skfdecor.com/uploaded-files/banner-image/International-Business-Award-202303.webp",
     },
     {
       image: "https://www.skfdecor.com/uploaded-files/banner-image/Designer-Beds41.webp",
-      subtitle: "DESIGNER BEDS BY SKF",
-      bgText: "LUXURY",
-      title1: "Bedtime Comfort",
-      title2: "Designed for You",
+      subTitle: <>Designer Beds by SKF <span>Luxury </span></>,
+      sliderTitle1: "Bedtime Comfort",
+      sliderTitle2: <><span>Designed</span> for You</>,
       link: "/bed",
+    },
+    {
+      image: "https://www.skfdecor.com/uploaded-files/banner-image/Smart-Bed25.webp",
+      subTitle: <>Designer Beds by SKF <span>Luxury </span></>,
+      sliderTitle1: "Bedtime Comfort",
+      sliderTitle2: <><span>Designed</span> for You</>,
+      link: "/smart-bed",
+    },
+    {
+      image: "https://www.skfdecor.com/uploaded-files/banner-image/Sofa-Sets54.webp",
+      subTitle: <>Sofa Sets by SKF <span>Luxury </span></>,
+      sliderTitle1: "Your Imagination",
+      sliderTitle2: <>Our <span>Sofa Creations</span></>,
+      link: "/sofa-set",
+    },
+    {
+      image: "https://www.skfdecor.com/uploaded-files/banner-image/Interior-Designer47.webp",
+      subTitle: <>Interior Designer <span> Leading </span></>,
+      sliderTitle1: "Your Space",
+      sliderTitle2: <>Our <span>Artistry</span></>,
+      link: "/interior-designer",
+    },
+    {
+      image: "https://www.skfdecor.com/uploaded-files/banner-image/Sofa-Set40.webp",
+      subTitle: <>Interior Designer<span>Leading </span></>,
+      sliderTitle1: "Your Space",
+      sliderTitle2: <>Our <span>Artistry</span></>,
+      link: "/sofa-set",
     },
   ];
 
@@ -59,31 +87,29 @@ const HeroSlider = () => {
                   <div className="imgDiv absolute inset-0">
                     <img
                       src={slide.image}
-                      alt={slide.title1}
+                      alt={slide.sliderTitle1 || "Banner"}
                       className="w-full h-full object-cover"
                     />
                   </div>
 
-                  <div className="over-bx absolute inset-0">
-                    <div className="sec-overlay absolute inset-0 bg-black/40"></div>
-                    <div className="caption">
-                      <div className="subTitle_1">
-                        {slide.subtitle.split(" BY SKF")[0]} BY SKF <span>{slide.bgText}</span>
+                  {slide.subTitle && (
+                    <div className="over-bx absolute inset-0">
+                      <div className="sec-overlay absolute inset-0 bg-black/40"></div>
+                      <div className="caption">
+                        <div className="subTitle_1">{slide.subTitle}</div>
+                        <div className="sliderTitle_1">{slide.sliderTitle1}</div>
+                        <div className="sliderTitle_2">{slide.sliderTitle2}</div>
+                        <a href={slide.link} className="readMore_1" title="View More">
+                          View More
+                          <span className="btn_caret">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                              <path d="m12.14 8.753-5.482 4.796c-.646.566-1.658.106-1.658-.753V3.204a1 1 0 0 1 1.659-.753l5.48 4.796a1 1 0 0 1 0 1.506z" />
+                            </svg>
+                          </span>
+                        </a>
                       </div>
-                      <div className="sliderTitle_1">{slide.title1}</div>
-                      <div className="sliderTitle_2">
-                        <span className="banner_span1">{slide.title2.split(" ")[0]}</span> {slide.title2.split(" ").slice(1).join(" ")}
-                      </div>
-                      <a href={slide.link} className="readMore_1" title="View More">
-                        View More
-                        <span className="btn_caret">
-                          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
-                            <path d="m12.14 8.753-5.482 4.796c-.646.566-1.658.106-1.658-.753V3.204a1 1 0 0 1 1.659-.753l5.48 4.796a1 1 0 0 1 0 1.506z" />
-                          </svg>
-                        </span>
-                      </a>
                     </div>
-                  </div>
+                  )}
                 </div>
               </div>
             )}

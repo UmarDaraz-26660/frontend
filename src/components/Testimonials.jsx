@@ -1,7 +1,8 @@
 import React from 'react';
 import { Swiper, SwiperSlide } from 'swiper/react';
-import { Autoplay } from 'swiper/modules';
+import { Autoplay, Pagination } from 'swiper/modules';
 import 'swiper/css';
+import 'swiper/css/pagination';
 
 const Testimonials = () => {
   const testimonials = [
@@ -23,29 +24,25 @@ const Testimonials = () => {
   ];
 
   return (
-    <div className="testimonials-area float-left w-full m-0 relative py-[50px] bg-[#fff]">
-      <div className="container mx-auto px-[15px] xl:max-w-[1320px] lg:max-w-[1140px] md:max-w-[720px] sm:max-w-[540px]">
+    <div 
+      className="testimonials-area float-left w-full m-0 relative py-[80px] bg-cover bg-center bg-no-repeat"
+      style={{ backgroundImage: "url('https://www.skfdecor.com/uploaded-files/banner-image/Sofa-Set40.webp')" }}
+    >
+      <div className="container mx-auto px-[15px] xl:max-w-[1320px] lg:max-w-[1140px] md:max-w-[720px] sm:max-w-[540px] relative z-10">
         <div className="flex flex-wrap items-center mx-[-15px]">
-          
-          <div className="w-full lg:w-1/2 px-[15px]">
-            <img 
-              src="https://www.skfdecor.com/designer/images/tes-vct.png" 
-              className="w-full max-w-[80%] mx-auto block mb-8 lg:mb-0" 
-              alt="Testimonials" 
-            />
-          </div>
 
-          <div className="w-full lg:w-1/2 px-[15px]">
+          <div className="w-full lg:w-[60%] xl:w-[55%] px-[15px]">
             <div className="testimonials_bx bg-white shadow-[0_5px_30px_rgba(0,0,0,0.05)]">
               <div className="title">Testimonials</div>
               <div className="sub-heading">What Our Client Say</div>
               
               <Swiper
-                modules={[Autoplay]}
+                modules={[Autoplay, Pagination]}
                 autoplay={{ delay: 5000, disableOnInteraction: false }}
+                pagination={{ clickable: true }}
                 spaceBetween={30}
                 slidesPerView={1}
-                className="testimonials mySwiper"
+                className="testimonials mySwiper pb-12"
               >
                 {testimonials.map((test, idx) => (
                   <SwiperSlide key={idx}>
