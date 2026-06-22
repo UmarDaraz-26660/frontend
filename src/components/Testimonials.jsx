@@ -25,8 +25,8 @@ const Testimonials = () => {
 
   return (
     <div 
-      className="testimonials-area float-left w-full m-0 relative py-[80px] bg-cover bg-center bg-no-repeat"
-      style={{ backgroundImage: "url('https://www.skfdecor.com/uploaded-files/banner-image/Sofa-Set40.webp')" }}
+      className="testimonials-area float-left w-full m-0 relative py-[80px] bg-cover bg-center bg-no-repeat bg-fixed"
+      style={{ backgroundImage: "url('https://www.skfdecor.com/uploaded-files/banner-image/Sofa-Sets54.webp')" }}
     >
       <div className="container mx-auto px-[15px] xl:max-w-[1320px] lg:max-w-[1140px] md:max-w-[720px] sm:max-w-[540px] relative z-10">
         <div className="flex flex-wrap items-center mx-[-15px]">
