@@ -118,18 +118,18 @@ const Footer = () => {
             </h4>
             <ul className="space-y-2 text-sm">
               {[
-                "Company Profile",
-                "Our Team",
-                "Photo Gallery",
-                "Blogs",
-                "Contact Us",
-                "Market Area",
-                "Sitemap",
-                "Terms and Conditions",
+                { label: "Company Profile", href: "/about-us" },
+                { label: "Our Team", href: "/our-team" },
+                { label: "Photo Gallery", href: "/gallery" },
+                { label: "Blogs", href: "/blogs" },
+                { label: "Contact Us", href: "/contact-us" },
+                { label: "Market Area", href: "/market-area" },
+                { label: "Sitemap", href: "/sitemap" },
+                { label: "Terms and Conditions", href: "/terms" },
               ].map((item, i) => (
                 <li key={i}>
-                  <Link to="#" className="hover:text-[#d62828]">
-                    {item}
+                  <Link to={item.href} className="footer-link">
+                    {item.label}
                   </Link>
                 </li>
               ))}
@@ -143,16 +143,20 @@ const Footer = () => {
             </h4>
             <ul className="space-y-2 text-sm">
               {[
-                "Living Room Sofa Set",
-                "Modern Sofa Set",
-                "Luxury Sofa Set",
-                "Royal Sofa Set",
-                "Wooden Sofa Set",
-                "Fabric Sofa",
-                "U Shaped Sofa Set",
-                "Designer Sofa Set",
+                { label: "Living Room Sofa Set", href: "/living-room-sofa-set" },
+                { label: "Modern Sofa Set", href: "/modern-sofa-set" },
+                { label: "Luxury Sofa Set", href: "/luxury-sofa-set" },
+                { label: "Royal Sofa Set", href: "/royal-sofa-set" },
+                { label: "Wooden Sofa Set", href: "/wooden-sofa-set" },
+                { label: "Fabric Sofa", href: "/fabric-sofa" },
+                { label: "U Shaped Sofa Set", href: "/u-shaped-sofa-set" },
+                { label: "Designer Sofa Set", href: "/designer-sofa-set" },
               ].map((item, i) => (
-                <li key={i}>{item}</li>
+                <li key={i}>
+                  <Link to={item.href} className="footer-link">
+                    {item.label}
+                  </Link>
+                </li>
               ))}
             </ul>
           </div>
@@ -164,16 +168,20 @@ const Footer = () => {
             </h4>
             <ul className="space-y-2 text-sm">
               {[
-                "Dining Room Table",
-                "Dining Table Set",
-                "Round Dining Table",
-                "Antique Dining Table",
-                "Square Dining Table",
-                "Marble Dining Table",
-                "Carved Dining Table",
-                "Oval Dining Table",
+                { label: "Dining Room Table", href: "/dining-room-table" },
+                { label: "Dining Table Set", href: "/dining-table-set" },
+                { label: "Round Dining Table", href: "/round-dining-table" },
+                { label: "Antique Dining Table", href: "/antique-dining-table" },
+                { label: "Square Dining Table", href: "/square-dining-table" },
+                { label: "Marble Dining Table", href: "/marble-dining-table" },
+                { label: "Carved Dining Table", href: "/carved-dining-table" },
+                { label: "Oval Dining Table", href: "/oval-dining-table" },
               ].map((item, i) => (
-                <li key={i}>{item}</li>
+                <li key={i}>
+                  <Link to={item.href} className="footer-link">
+                    {item.label}
+                  </Link>
+                </li>
               ))}
             </ul>
           </div>

@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useEffect, useRef } from 'react';
 import HeroSlider from '../components/HeroSlider';
 import ProductCarousel from '../components/ProductCarousel';
 import FeaturesGrid from '../components/FeaturesGrid';
@@ -53,6 +53,24 @@ const Home = () => {
     { name: 'Oval Dining Table', image: 'https://www.skfdecor.com/uploaded-files/category/images/thumbs/Oval-Dining-Table-thumbs-263X263.webp', link: '/oval-dining-table' },
   ];
 
+  const welcomeRef = useRef(null);
+
+  useEffect(() => {
+    const el = welcomeRef.current;
+    if (!el) return;
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          el.classList.remove('opacity-0', 'translate-x-[-60px]');
+          el.classList.add('opacity-100', 'translate-x-0');
+        }
+      },
+      { threshold: 0.15 }
+    );
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, []);
+
   return (
     <div className="w-full">
       <HeroSlider />
@@ -63,7 +81,9 @@ const Home = () => {
         <div className="container mx-auto px-[15px] xl:max-w-[1320px] lg:max-w-[1140px] md:max-w-[720px] sm:max-w-[540px]">
           <div className="flex flex-wrap mx-[-15px]">
             <div className="w-full px-[15px]">
-              <div className="content-bx animate-[fadeInLeft_1s_both]">
+              <div
+                ref={welcomeRef}
+                className="content-bx opacity-0 translate-x-[-60px] transition-all duration-700 ease-out">
                 <div className="title_1">India & UAE’s Trusted Luxury Interior & Furniture Brand</div>
                 <p>We design interiors that don’t just look beautiful  they define your lifestyle.  
       From complete interior solutions to customized furniture, we deliver luxury, comfort, and elegance in every detail.</p>

@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Saira:wght@100;200;300;400;500;600;700;800;900&display=swap');
+﻿@import url('https://fonts.googleapis.com/css2?family=Saira:wght@100;200;300;400;500;600;700;800;900&display=swap');
 @import "tailwindcss";
 
 @theme {
@@ -405,3 +405,8 @@ body {
 .testimonials .swiper-pagination { text-align: left; bottom: 0 !important; }
 .testimonials .swiper-pagination-bullet { width: 6px; height: 6px; background: #ccc; opacity: 1; margin: 0 5px !important; }
 .testimonials .swiper-pagination-bullet-active { background: #000; outline: 1px solid #000; outline-offset: 3px; }
+
+.footer-link { position: relative; display: inline-block; padding-left: 0; transition: padding-left 0.3s ease, color 0.3s ease; }
+.footer-link::before { content: '›'; position: absolute; left: 0; top: 50%; transform: translateY(-50%) translateX(-10px); opacity: 0; color: #d62828; transition: all 0.3s ease; font-size: 1.2rem; font-weight: bold; }
+.footer-link:hover { padding-left: 14px; color: #d62828; }
+.footer-link:hover::before { opacity: 1; transform: translateY(-50%) translateX(0); }
