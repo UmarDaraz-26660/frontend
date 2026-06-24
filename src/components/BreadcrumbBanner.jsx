@@ -85,7 +85,8 @@
 import React from "react";
 import { Link } from "react-router-dom";
 
-const BreadcrumbBanner = ({ title, bgImage }) => {
+const BreadcrumbBanner = ({ title, bannerTitle, bgImage }) => {
+  const displayBannerTitle = bannerTitle || title;
   return (
     <>
       {/* Banner */}
@@ -124,7 +125,7 @@ const BreadcrumbBanner = ({ title, bgImage }) => {
                 tracking-wide
               "
             >
-              {title}
+              {displayBannerTitle}
             </h1>
           </div>
         </div>

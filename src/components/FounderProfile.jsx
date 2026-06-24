@@ -37,6 +37,7 @@ const FounderProfile = () => {
                   fontWeight: 600,
                   color: '#d62828',
                   marginBottom: '20px',
+                  textAlign: "center",
                 }}
               >
                 Mr. Naseem Khan
