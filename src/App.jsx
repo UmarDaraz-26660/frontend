@@ -22,7 +22,7 @@ function App() {
     <Router>
       <div className="flex flex-col min-h-screen" style={{ overflowX: 'hidden' }}>
         <Sidebar />
-        <div className="flex-grow pl-[60px]" style={{ overflowX: 'hidden', minWidth: 0 }}>
+        <div className="flex-grow pl-0 lg:pl-[60px]" style={{ overflowX: 'hidden', minWidth: 0 }}>
           <Navbar />
           <main className="w-full">
             <Routes>

@@ -268,6 +268,41 @@ const ServiceDetail = () => {
         .view_btn.active {
           background: #c6261d;
         }
+
+        @media (max-width: 767px) {
+          .main_title {
+            font-size: 22px;
+            margin-bottom: 25px;
+          }
+          .content_text p {
+            font-size: 14px;
+            line-height: 22px;
+          }
+          .sub_title {
+            font-size: 18px;
+            margin: 20px 0 10px 0;
+          }
+          .wall_title {
+            font-size: 22px;
+          }
+          .wall_desc {
+            font-size: 13px;
+            line-height: 20px;
+            margin-bottom: 25px;
+          }
+          .wall_of_fame img {
+            max-width: 45%;
+            height: auto;
+            max-height: 120px;
+          }
+          .card_item img {
+            height: 200px;
+          }
+          .card_btn_group {
+            flex-wrap: wrap;
+            gap: 10px;
+          }
+        }
       `}</style>
 
       <section className="service_detail_page">

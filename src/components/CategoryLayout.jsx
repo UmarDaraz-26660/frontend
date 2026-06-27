@@ -110,6 +110,19 @@ const CategoryLayout = ({ title, items }) => {
         .moreBtn svg {
           margin-right: 8px;
         }
+        @media (max-width: 767px) {
+          .tx-bx {
+            padding: 20px 15px;
+          }
+          .tx-bx .title a {
+            font-size: 18px;
+          }
+          .tx-bx .info p {
+            font-size: 14px;
+            line-height: 22px;
+            margin-bottom: 20px;
+          }
+        }
       `}</style>
 
       <section className="services_page">
