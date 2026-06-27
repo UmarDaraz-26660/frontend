@@ -6,6 +6,16 @@ import Home from './pages/Home';
 import AboutUs from './pages/AboutUs';
 import ContactUs from './pages/ContactUs';
 import Sidebar from './components/Sidebar';
+import Blogs from './pages/Blogs';
+import Gallery from './pages/Gallery';
+import PhotoGallery from './pages/PhotoGallery';
+import VideoGallery from './pages/VideoGallery';
+import BlogDetail from './pages/BlogDetail';
+import Services from './pages/Services';
+import ServiceDetail from './pages/ServiceDetail';
+import SofaSet from './pages/SofaSet';
+import Bed from './pages/Bed';
+import DiningTable from './pages/DiningTable';
 
 function App() {
   return (
@@ -19,6 +29,24 @@ function App() {
               <Route path="/" element={<Home />} />
               <Route path="/about-us" element={<AboutUs />} />
               <Route path="/contact-us" element={<ContactUs />} />
+              <Route path="/blogs" element={<Blogs />} />
+              <Route path="/blog/:id" element={<BlogDetail />} />
+              <Route path="/services" element={<Services />} />
+              <Route path="/services/:serviceId" element={<ServiceDetail />} />
+              <Route path="/office-interior-designer" element={<ServiceDetail />} />
+              
+              <Route path="/sofa-set" element={<SofaSet />} />
+              <Route path="/sofa-set/:serviceId" element={<ServiceDetail />} />
+              
+              <Route path="/bed" element={<Bed />} />
+              <Route path="/bed/:serviceId" element={<ServiceDetail />} />
+              
+              <Route path="/dining-table" element={<DiningTable />} />
+              <Route path="/dining-table/:serviceId" element={<ServiceDetail />} />
+
+              <Route path="/gallery" element={<PhotoGallery />} />
+              <Route path="/photo-gallery" element={<PhotoGallery />} />
+              <Route path="/video-gallery" element={<VideoGallery />} />
             </Routes>
           </main>
           <Footer />
@@ -30,3 +58,4 @@ function App() {
 }
 
 export default App;
+

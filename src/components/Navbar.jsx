@@ -176,12 +176,12 @@ const Navbar = () => {
                     </Link>
                     <ul className="absolute top-[100%] left-0 text-left bg-white shadow-lg w-[200px] opacity-0 invisible group-hover:visible group-hover:opacity-100 transition-all duration-300 z-50 border-t-2 border-[#c6261d]">
                       <li className="border-b border-gray-100">
-                        <Link to="/gallery" className="block px-4 py-[10px] text-[14px] text-gray-700 hover:text-[#c6261d] hover:bg-gray-50 transition-colors">
+                        <Link to="/photo-gallery" className="block px-4 py-[10px] text-[14px] text-gray-700 hover:text-[#c6261d] hover:bg-gray-50 transition-colors">
                           Photo Gallery
                         </Link>
                       </li>
                       <li>
-                        <Link to="/gallery" className="block px-4 py-[10px] text-[14px] text-gray-700 hover:text-[#c6261d] hover:bg-gray-50 transition-colors">
+                        <Link to="/video-gallery" className="block px-4 py-[10px] text-[14px] text-gray-700 hover:text-[#c6261d] hover:bg-gray-50 transition-colors">
                           Video Gallery
                         </Link>
                       </li>

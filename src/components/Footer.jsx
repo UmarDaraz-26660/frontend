@@ -120,7 +120,7 @@ const Footer = () => {
               {[
                 { label: "Company Profile", href: "/about-us" },
                 { label: "Our Team", href: "/our-team" },
-                { label: "Photo Gallery", href: "/gallery" },
+                { label: "Photo Gallery", href: "/photo-gallery" },
                 { label: "Blogs", href: "/blogs" },
                 { label: "Contact Us", href: "/contact-us" },
                 { label: "Market Area", href: "/market-area" },
