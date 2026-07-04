@@ -2,13 +2,13 @@ import React from 'react';
 
 /* ── SVG icons matching live site ── */
 const LocationIcon = () => (
-  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="#c6261d" viewBox="0 0 16 16" style={{ flexShrink: 0, marginTop: '3px' }}>
+  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="#115e3b" viewBox="0 0 16 16" style={{ flexShrink: 0, marginTop: '3px' }}>
     <path d="M8 16s6-5.686 6-10A6 6 0 0 0 2 6c0 4.314 6 10 6 10zm0-7a3 3 0 1 1 0-6 3 3 0 0 1 0 6z"/>
   </svg>
 );
 
 const PhoneIcon = () => (
-  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="#c6261d" viewBox="0 0 480.56 480.56" style={{ flexShrink: 0, marginTop: '2px' }}>
+  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="#115e3b" viewBox="0 0 480.56 480.56" style={{ flexShrink: 0, marginTop: '2px' }}>
     <path d="M365.354,317.9c-15.7-15.5-35.3-15.5-50.9,0c-11.9,11.8-23.8,23.6-35.5,35.6c-3.2,3.3-5.9,4-9.8,1.8c-7.7-4.2-15.9-7.6-23.3-12.2c-34.5-21.7-63.4-49.6-89-81c-12.7-15.6-24-32.3-31.9-51.1c-1.6-3.8-1.3-6.3,1.8-9.4c11.9-11.5,23.5-23.3,35.2-35.1c16.3-16.4,16.3-35.6-0.1-52.1c-9.3-9.4-18.6-18.6-27.9-28c-9.6-9.6-19.1-19.3-28.8-28.8c-15.7-15.3-35.3-15.3-50.9,0.1c-12,11.8-23.5,23.9-35.7,35.5c-11.3,10.7-17,23.8-18.2,39.1c-1.9,24.9,4.2,48.4,12.8,71.3c17.6,47.4,44.4,89.5,76.9,128.1c43.9,52.2,96.3,93.5,157.6,123.3c27.6,13.4,56.2,23.7,87.3,25.4c21.4,1.2,40-4.2,54.9-20.9c10.2-11.4,21.7-21.8,32.5-32.7c16-16.2,16.1-35.8,0.2-51.8C403.554,355.9,384.454,336.9,365.354,317.9z"/>
     <path d="M346.254,238.2l36.9-6.3c-5.8-33.9-21.8-64.6-46.1-89c-25.7-25.7-58.2-41.9-94-46.9l-5.2,37.1c27.7,3.9,52.9,16.4,72.8,36.3C329.454,188.2,341.754,212,346.254,238.2z"/>
     <path d="M403.954,77.8c-42.6-42.6-96.5-69.5-156-77.8l-5.2,37.1c51.4,7.2,98,30.5,134.8,67.2c34.9,34.9,57.8,79,66.1,127.5l36.9-6.3C470.854,169.3,444.354,118.3,403.954,77.8z"/>
@@ -16,7 +16,7 @@ const PhoneIcon = () => (
 );
 
 const WhatsAppIcon = () => (
-  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="#c6261d" viewBox="0 0 16 16" style={{ flexShrink: 0, marginTop: '2px' }}>
+  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="#115e3b" viewBox="0 0 16 16" style={{ flexShrink: 0, marginTop: '2px' }}>
     <path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326zM7.994 14.521a6.573 6.573 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.729.729 0 0 0-.529.247c-.182.198-.691.677-.691 1.654 0 .977.71 1.916.81 2.049.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232z"/>
   </svg>
 );
@@ -44,46 +44,46 @@ const ContactInfo = () => {
       `}</style>
 
       {/* Heading */}
-      <h2 style={{ color: '#c6261d', fontSize: '20px', fontWeight: 700, marginBottom: '8px', marginTop: 0 }}>
+      <h2 style={{ color: '#115e3b', fontSize: '20px', fontWeight: 700, marginBottom: '8px', marginTop: 0 }}>
         Contact Information
       </h2>
       <p style={{ fontSize: '14px', color: '#555', lineHeight: '22px', marginBottom: '14px' }}>
         Write to us or call us, get quick response powered by our advanced customer support team.
       </p>
       <p style={{ fontSize: '14px', fontWeight: 600, color: '#363636', marginBottom: '14px' }}>
-        SKF Decor Pvt. Ltd.
+        Pak Decores
       </p>
 
-      {/* India Office */}
+      {/* Pakistan Office */}
       <div className="ci-row-item">
         <LocationIcon />
         <div>
-          <span className="ci-bold">India Office:</span>
-          F - 343, Old MB Road, Lado Sarai, New Delhi, Delhi 110030, India
+          <span className="ci-bold">Pakistan Office:</span>
+          Plot 42, Main Boulevard, Gulberg III, Lahore, Pakistan
         </div>
       </div>
 
-      {/* Call India */}
+      {/* Call Pakistan */}
       <div className="ci-row-item">
         <PhoneIcon />
         <div>
-          <a href="tel:+919718080807" style={{ color: '#363636', textDecoration: 'none' }}
-            onMouseEnter={e => e.currentTarget.style.color = '#c6261d'}
+          <a href="tel:+923184929544" style={{ color: '#363636', textDecoration: 'none' }}
+            onMouseEnter={e => e.currentTarget.style.color = '#115e3b'}
             onMouseLeave={e => e.currentTarget.style.color = '#363636'}>
-            Call: +91-971-808-0807
+            Call: +92-318-492-9544
           </a>
         </div>
       </div>
 
-      {/* WhatsApp India */}
+      {/* WhatsApp Pakistan */}
       <div className="ci-row-item">
         <WhatsAppIcon />
         <div>
-          <a href="https://wa.me/919718080807" target="_blank" rel="noopener noreferrer"
+          <a href="https://wa.me/923184929544" target="_blank" rel="noopener noreferrer"
             style={{ color: '#363636', textDecoration: 'none' }}
-            onMouseEnter={e => e.currentTarget.style.color = '#c6261d'}
+            onMouseEnter={e => e.currentTarget.style.color = '#115e3b'}
             onMouseLeave={e => e.currentTarget.style.color = '#363636'}>
-            Whatsapp:+91- 971-808-0807
+            Whatsapp: +92-318-492-9544
           </a>
         </div>
       </div>
@@ -103,30 +103,30 @@ const ContactInfo = () => {
         <div>
           <a href="https://wa.me/971503338615" target="_blank" rel="noopener noreferrer"
             style={{ color: '#363636', textDecoration: 'none' }}
-            onMouseEnter={e => e.currentTarget.style.color = '#c6261d'}
+            onMouseEnter={e => e.currentTarget.style.color = '#115e3b'}
             onMouseLeave={e => e.currentTarget.style.color = '#363636'}>
-            Whatsapp:+91-50-333-8615
+            Whatsapp: +971-50-333-8615
           </a>
         </div>
       </div>
 
       {/* Get in Touch */}
       <div style={{ marginTop: '18px' }}>
-        <h3 style={{ color: '#c6261d', fontSize: '16px', fontWeight: 700, marginBottom: '10px' }}>
+        <h3 style={{ color: '#115e3b', fontSize: '16px', fontWeight: 700, marginBottom: '10px' }}>
           Get in Touch
         </h3>
         <div style={{ display: 'flex', gap: '8px' }}>
           <a
-            href="https://www.youtube.com/channel/UCcIVW1yFZD7nJ9xFl5pDGWg"
+            href="https://www.youtube.com/"
             target="_blank" rel="noopener noreferrer"
             className="ci-social-btn"
-            style={{ background: '#c6261d' }}
+            style={{ background: '#115e3b' }}
             title="YouTube"
           >
             <YoutubeIcon />
           </a>
           <a
-            href="https://www.instagram.com/decorskf"
+            href="https://www.instagram.com/"
             target="_blank" rel="noopener noreferrer"
             className="ci-social-btn"
             style={{ background: '#e1306c' }}

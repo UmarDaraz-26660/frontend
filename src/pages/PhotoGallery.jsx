@@ -5,64 +5,64 @@ import FooterCTA from '../components/FooterCTA';
 const PhotoGallery = () => {
   const photos = [
     {
-      thumb: "https://www.skfdecor.com/uploaded-files/gallery/photos/thumbs/Rithvik-Dhanjani-with-Mr.-Naseem-Khan-in-Industry-Leader-Awards-20229-thumbs-600X400.jpg",
-      large: "https://www.skfdecor.com/uploaded-files/gallery/photos/thumbs/Rithvik-Dhanjani-with-Mr.-Naseem-Khan-in-Industry-Leader-Awards-20229-thumbs-800X533.jpg",
-      title: "Rithvik Dhanjani with Mr. Naseem Khan in Industry Leader Awards 2022"
+      thumb: "https://images.unsplash.com/photo-1617806118233-18e1db207f62?auto=format&fit=crop&w=600&h=400&q=80",
+      large: "https://images.unsplash.com/photo-1617806118233-18e1db207f62?auto=format&fit=crop&w=1200&h=800&q=80",
+      title: "Premium Solid Wood Dining Table Installation"
     },
     {
-      thumb: "https://www.skfdecor.com/uploaded-files/gallery/photos/thumbs/SKF-Decor-Received-ILA-202210-thumbs-600X400.jpg",
-      large: "https://www.skfdecor.com/uploaded-files/gallery/photos/thumbs/SKF-Decor-Received-ILA-202210-thumbs-800X533.jpg",
-      title: "SKF Decor Received ILA 2022"
+      thumb: "https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=600&h=400&q=80",
+      large: "https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=1200&h=800&q=80",
+      title: "Custom Handcrafted Designer Bed Setup"
     },
     {
-      thumb: "https://www.skfdecor.com/uploaded-files/gallery/photos/thumbs/ILA-202211-thumbs-600X400.jpg",
-      large: "https://www.skfdecor.com/uploaded-files/gallery/photos/thumbs/ILA-202211-thumbs-800X533.jpg",
-      title: "ILA 2022"
+      thumb: "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=600&h=400&q=80",
+      large: "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1200&h=800&q=80",
+      title: "Executive Office Cabin Interior Design"
     },
     {
-      thumb: "https://www.skfdecor.com/uploaded-files/gallery/photos/thumbs/Rithvik-Dhanjani-with-Mr.-Naseem-Khan-in-ILA-202212-thumbs-600X400.jpg",
-      large: "https://www.skfdecor.com/uploaded-files/gallery/photos/thumbs/Rithvik-Dhanjani-with-Mr.-Naseem-Khan-in-ILA-202212-thumbs-800X533.jpg",
-      title: "Rithvik Dhanjani with Mr. Naseem Khan in ILA 2022"
+      thumb: "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=600&h=400&q=80",
+      large: "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1200&h=800&q=80",
+      title: "Royal Green and Gold Sofa Lounge Setup"
     },
     {
-      thumb: "https://www.skfdecor.com/uploaded-files/gallery/photos/thumbs/Mr.-Naseem-Khan-Received-the-ILA-Awards-2022-from-Ms.-Sonali-Bendre13-thumbs-600X400.jpg",
-      large: "https://www.skfdecor.com/uploaded-files/gallery/photos/thumbs/Mr.-Naseem-Khan-Received-the-ILA-Awards-2022-from-Ms.-Sonali-Bendre13-thumbs-800X533.jpg",
-      title: "Mr. Naseem Khan Received the ILA Awards 2022 from Ms. Sonali Bendre"
+      thumb: "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=600&h=400&q=80",
+      large: "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1200&h=800&q=80",
+      title: "Custom Modular Furniture for Apartment Living"
     },
     {
-      thumb: "https://www.skfdecor.com/uploaded-files/gallery/photos/thumbs/Mr.-Nasheem-Khan-at-ILA-202214-thumbs-600X400.jpg",
-      large: "https://www.skfdecor.com/uploaded-files/gallery/photos/thumbs/Mr.-Nasheem-Khan-at-ILA-202214-thumbs-800X533.jpg",
-      title: "Mr. Nasheem Khan at ILA 2022"
+      thumb: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=600&h=400&q=80",
+      large: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&h=800&q=80",
+      title: "Bespoke Villa Kitchen and Dining Lounge"
     },
     {
-      thumb: "https://www.skfdecor.com/uploaded-files/gallery/photos/thumbs/SKF-Decor-Received-the-ILA-Awards-2022-from-Ms.-Sonali-Bendre15-thumbs-600X400.jpg",
-      large: "https://www.skfdecor.com/uploaded-files/gallery/photos/thumbs/SKF-Decor-Received-the-ILA-Awards-2022-from-Ms.-Sonali-Bendre15-thumbs-800X533.jpg",
-      title: "SKF Decor Received the ILA Awards 2022 from Ms. Sonali Bendre"
+      thumb: "https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=600&h=400&q=80",
+      large: "https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1200&h=800&q=80",
+      title: "Modern Conference and Boardroom Setup"
     },
     {
-      thumb: "https://www.skfdecor.com/uploaded-files/gallery/photos/thumbs/Award-Received-from-Mr.-Sonu-Sood16-thumbs-600X400.jpg",
-      large: "https://www.skfdecor.com/uploaded-files/gallery/photos/thumbs/Award-Received-from-Mr.-Sonu-Sood16-thumbs-800X533.jpg",
-      title: "Award Received from Mr. Sonu Sood"
+      thumb: "https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=600&h=400&q=80",
+      large: "https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1200&h=800&q=80",
+      title: "Custom Aesthetic Furniture for Luxury Cafe"
     },
     {
-      thumb: "https://www.skfdecor.com/uploaded-files/gallery/photos/thumbs/GEA-202217-thumbs-600X400.jpg",
-      large: "https://www.skfdecor.com/uploaded-files/gallery/photos/thumbs/GEA-202217-thumbs-800X533.jpg",
-      title: "GEA 2022"
+      thumb: "https://images.unsplash.com/photo-1540518614846-7eded433c457?auto=format&fit=crop&w=600&h=400&q=80",
+      large: "https://images.unsplash.com/photo-1540518614846-7eded433c457?auto=format&fit=crop&w=1200&h=800&q=80",
+      title: "Custom Smart Bed and Room Decor"
     },
     {
-      thumb: "https://www.skfdecor.com/uploaded-files/gallery/photos/thumbs/SKF-Decor-Received-Award-from-Mr.-Anupam-Kher19-thumbs-600X400.jpg",
-      large: "https://www.skfdecor.com/uploaded-files/gallery/photos/thumbs/SKF-Decor-Received-Award-from-Mr.-Anupam-Kher19-thumbs-800X533.jpg",
-      title: "SKF Decor Received Award from Mr. Anupam Kher"
+      thumb: "https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=600&h=400&q=80",
+      large: "https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=1200&h=800&q=80",
+      title: "Commercial Office Receptionist Desk Styling"
     },
     {
-      thumb: "https://www.skfdecor.com/uploaded-files/gallery/photos/thumbs/Global-Exellence-Awards-202220-thumbs-600X400.jpg",
-      large: "https://www.skfdecor.com/uploaded-files/gallery/photos/thumbs/Global-Exellence-Awards-202220-thumbs-800X533.jpg",
-      title: "Global Exellence Awards 2022"
+      thumb: "https://images.unsplash.com/photo-1618219908412-a29a1bb7b86e?auto=format&fit=crop&w=600&h=400&q=80",
+      large: "https://images.unsplash.com/photo-1618219908412-a29a1bb7b86e?auto=format&fit=crop&w=1200&h=800&q=80",
+      title: "Custom Handcrafted Royal Living Room Setup"
     },
     {
-      thumb: "https://www.skfdecor.com/uploaded-files/gallery/photos/thumbs/Mr.-Naseem-Khan-at-GEA-202222-thumbs-600X400.jpg",
-      large: "https://www.skfdecor.com/uploaded-files/gallery/photos/thumbs/Mr.-Naseem-Khan-at-GEA-202222-thumbs-800X533.jpg",
-      title: "Mr. Naseem Khan at GEA 2022"
+      thumb: "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=600&h=400&q=80",
+      large: "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&h=800&q=80",
+      title: "Premium Sofa and High Ceiling Villa Setup"
     }
   ];
 
@@ -70,7 +70,7 @@ const PhotoGallery = () => {
     <>
       <BreadcrumbBanner
         title="Photo Gallery"
-        bgImage="https://www.skfdecor.com/designer/images/about/abt-banner.jpg"
+        bgImage="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1200&q=80"
       />
 
       <style>{`
@@ -83,7 +83,7 @@ const PhotoGallery = () => {
         .title_2 {
           text-align: center;
           margin-bottom: 40px;
-          color: #c6261d;
+          color: #115e3b;
           font-size: 24px;
           font-weight: 700;
           text-transform: capitalize;
@@ -120,7 +120,7 @@ const PhotoGallery = () => {
           background: #f1f1f1;
           padding: 10px 15px;
           text-align: center;
-          color: #c6261d;
+          color: #115e3b;
           font-weight: 700;
           font-size: 14px;
           line-height: 1.4;
@@ -129,7 +129,7 @@ const PhotoGallery = () => {
           z-index: 1;
         }
         .gallery_item:hover .gallery_item_info {
-          background: #c6261d;
+          background: #115e3b;
           color: #fff;
         }
       `}</style>

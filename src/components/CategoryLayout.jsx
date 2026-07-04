@@ -9,7 +9,7 @@ const CategoryLayout = ({ title, items }) => {
     <>
       <BreadcrumbBanner
         title={title}
-        bgImage="https://www.skfdecor.com/designer/images/about/abt-banner.jpg"
+        bgImage="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1200&q=80"
       />
 
       <style>{`
@@ -28,7 +28,7 @@ const CategoryLayout = ({ title, items }) => {
           padding-bottom: 10px;
         }
         .title_2 span {
-          color: #c6261d;
+          color: #115e3b;
         }
         .title_2:after {
           content: "";
@@ -71,7 +71,7 @@ const CategoryLayout = ({ title, items }) => {
           margin: 0 0 15px 0;
         }
         .tx-bx .title a {
-          color: #c6261d;
+          color: #115e3b;
           font-size: 22px;
           font-weight: 600;
           text-decoration: none;
@@ -94,18 +94,18 @@ const CategoryLayout = ({ title, items }) => {
         .moreBtn {
           display: inline-flex;
           align-items: center;
-          background: #c6261d;
+          background: #115e3b;
           color: #fff;
           padding: 10px 25px;
           font-size: 14px;
           font-weight: 600;
           text-decoration: none;
           transition: 0.3s;
-          border: 1px solid #c6261d;
+          border: 1px solid #115e3b;
         }
         .moreBtn:hover {
           background: transparent;
-          color: #c6261d;
+          color: #115e3b;
         }
         .moreBtn svg {
           margin-right: 8px;

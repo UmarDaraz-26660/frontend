@@ -93,7 +93,7 @@ const BreadcrumbBanner = ({ title, bannerTitle, bgImage }) => {
       <section
         className="relative w-full overflow-hidden"
         style={{
-          height: "295px",
+          height: "350px",
           backgroundImage: `url(${bgImage})`,
           backgroundSize: "cover",
           backgroundPosition: "center center",

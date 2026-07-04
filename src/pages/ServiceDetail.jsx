@@ -15,41 +15,41 @@ const getPageData = (slug) => {
   // Default content maps
   const dataMap = {
     "office-interior-designer": {
-      title: "Office Interior Designer in Delhi",
-      subtitle: "Top Office Interior Designing Services in India",
-      image: "https://www.skfdecor.com/uploaded-files/category/images/Office-Interior-Designer4.webp",
-      desc1: "At SKF Decor Pvt. Ltd., we understand that an office is more than just a workspace—it's a place where ideas flourish, teams collaborate, and productivity thrives. As the Best Office Interior Designer in Delhi, we specialize in creating office interiors that not only reflect your company's values but also meet the specific needs of your business. Designs developed by us focus on inspiring creativity, teamwork, and motivation in the workplace.",
+      title: "Office Interior Designer in Lahore",
+      subtitle: "Top Office Interior Designing Services in Pakistan",
+      image: "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=80",
+      desc1: "At Pak Decores, we understand that an office is more than just a workspace—it's a place where ideas flourish, teams collaborate, and productivity thrives. As the Best Office Interior Designer in Lahore, we specialize in creating office interiors that not only reflect your company's values but also meet the specific needs of your business. Designs developed by us focus on inspiring creativity, teamwork, and motivation in the workplace.",
       desc2: "To us, office design is so much more than just good-looking spaces. The crafting of a reflection of your brand identity and promoting an overall healthy work atmosphere. Every detail, from the ergonomic furniture to choosing to light, will be carefully put into the design in order to fulfill your vision and maximize the use of the space."
     },
     "living-room-sofa-set": {
-      title: "Living Room Sofa Set in Delhi",
-      subtitle: "Top Living Room Sofa Set Manufacturers in India",
-      image: "https://www.skfdecor.com/uploaded-files/category/images/thumbs/Living-Room-Sofa-Set-thumbs-350X350.webp",
-      desc1: "A sofa set is frequently seen as the focal point of the living room, as well as an ideal location for spending quality time with one's family or entertaining guests. SKF Decor Pvt. Ltd. is a premium Living Room Sofa Sets Manufacturers in Delhi. Our sofa sets are the most significant component of home decor since they have the potential to offer the house furnishings a beautiful charm.",
+      title: "Living Room Sofa Set in Lahore",
+      subtitle: "Top Living Room Sofa Set Manufacturers in Pakistan",
+      image: "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=800&q=80",
+      desc1: "A sofa set is frequently seen as the focal point of the living room, as well as an ideal location for spending quality time with one's family or entertaining guests. Pak Decores is a premium Living Room Sofa Sets Manufacturers in Lahore. Our sofa sets are the most significant component of home decor since they have the potential to offer the house furnishings a beautiful charm.",
       desc2: "Our living room sofa sets combine style, comfort, and durability. Crafted by skilled artisans using high-quality wood and premium upholstery fabrics, our sofas are built to last. We offer a wide range of designs, colors, and layouts to fit any living space perfectly, matching your design vision."
     },
     "queen-size-bed": {
-      title: "Queen Size Bed in Delhi",
-      subtitle: "Top Queen Size Bed Manufacturers in India",
-      image: "https://www.skfdecor.com/uploaded-files/category/images/thumbs/Queen-Size-Bed-thumbs-350X350.webp",
-      desc1: "SKF Decor Pvt. Ltd. offers an extensive collection of queen size beds to suit any bedroom decor. We are the chief Queen Size Bed Manufacturers in Delhi. Our range of queen size beds includes a variety of styles and designs, from traditional to contemporary. We use only high-quality materials to ensure our beds are durable and long-lasting.",
+      title: "Queen Size Bed in Lahore",
+      subtitle: "Top Queen Size Bed Manufacturers in Pakistan",
+      image: "https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=800&q=80",
+      desc1: "Pak Decores offers an extensive collection of queen size beds to suit any bedroom decor. We are the chief Queen Size Bed Manufacturers in Lahore. Our range of queen size beds includes a variety of styles and designs, from traditional to contemporary. We use only high-quality materials to ensure our beds are durable and long-lasting.",
       desc2: "Our queen size beds are designed to offer optimal support and comfort for a good night's sleep. With built-in storage options, custom headboards, and elegant finishes, our beds combine utility with luxury to make your bedroom a cozy haven."
     },
     "dining-room-table": {
-      title: "Dining Room Table in Delhi",
-      subtitle: "Top Dining Room Table Manufacturers in India",
-      image: "https://www.skfdecor.com/uploaded-files/category/images/thumbs/Dining-Room-Table-thumbs-350X350.webp",
-      desc1: "SKF Decor Pvt. Ltd. has a huge assortment of dining tables to enhance the style and efficiency of any dining space. We are the well-known Dining Room Table Manufacturers in Delhi. Our collection comprises modern, traditional, and contemporary designs made of high-quality materials such as wood, glass, and metal.",
+      title: "Dining Room Table in Lahore",
+      subtitle: "Top Dining Room Table Manufacturers in Pakistan",
+      image: "https://images.unsplash.com/photo-1617806118233-18e1db207f62?auto=format&fit=crop&w=800&q=80",
+      desc1: "Pak Decores has a huge assortment of dining tables to enhance the style and efficiency of any dining space. We are the well-known Dining Room Table Manufacturers in Lahore. Our collection comprises modern, traditional, and contemporary designs made of high-quality materials such as wood, glass, and metal.",
       desc2: "Our dining tables are built to bring families together. Available in multiple finishes, sizes, and seating capacities, we customize every table to fit your dining room size and layout. Enhance your dining experience with our premium craftsmanship."
     }
   };
 
   // Fallback default structure if slug is not explicitly mapped
   return dataMap[slug] || {
-    title: `${formattedTitle} in Delhi`,
-    subtitle: `Top ${formattedTitle} Manufacturers & Services in India`,
-    image: "https://www.skfdecor.com/uploaded-files/category/images/thumbs/Interior-Designer-thumbs-350X350.webp",
-    desc1: `Looking for premium quality ${formattedTitle}? SKF Decor Pvt. Ltd. is a leading provider and manufacturer in Delhi, India. We offer highly durable, customizable, and aesthetically superior designs tailored to fit modern Indian homes and commercial spaces. Our designs focus on durability and visual excellence.`,
+    title: `${formattedTitle} in Lahore`,
+    subtitle: `Top ${formattedTitle} Manufacturers & Services in Pakistan`,
+    image: "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=800&q=80",
+    desc1: `Looking for premium quality ${formattedTitle}? Pak Decores is a leading provider and manufacturer in Lahore, Pakistan. We offer highly durable, customizable, and aesthetically superior designs tailored to fit modern Pakistani homes and commercial spaces. Our designs focus on durability and visual excellence.`,
     desc2: `Our customized ${formattedTitle} collection features top-grade materials, modern designs, and excellent finishes. We work closely with our clients to transform their vision into reality, ensuring maximum utility and style compatibility.`
   };
 };
@@ -63,30 +63,30 @@ const ServiceDetail = () => {
   const relatedProducts = [
     {
       title: "Commercial Design",
-      image: "https://www.skfdecor.com/uploaded-files/category/images/thumbs/Commercial-Interior-Designer-thumbs-350X350.webp"
+      image: "https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=600&q=80"
     },
     {
       title: "Luxury Lounge Setup",
-      image: "https://www.skfdecor.com/uploaded-files/category/images/thumbs/Living-Room-Sofa-Set-thumbs-350X350.webp"
+      image: "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=600&q=80"
     },
     {
       title: "Modern Bedroom Setup",
-      image: "https://www.skfdecor.com/uploaded-files/category/images/thumbs/Queen-Size-Bed-thumbs-350X350.webp"
+      image: "https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=600&q=80"
     }
   ];
 
   const allCategories = [
     {
       title: "Interior Designer",
-      image: "https://www.skfdecor.com/uploaded-files/category/images/thumbs/Interior-Designer-thumbs-350X350.webp"
+      image: "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=600&q=80"
     },
     {
       title: "Commercial Interior Designer",
-      image: "https://www.skfdecor.com/uploaded-files/category/images/thumbs/Commercial-Interior-Designer-thumbs-350X350.webp"
+      image: "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=600&q=80"
     },
     {
       title: "Apartment Interior Designer",
-      image: "https://www.skfdecor.com/uploaded-files/category/images/thumbs/Apartment-Interior-Designer-thumbs-350X350.webp"
+      image: "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=600&q=80"
     }
   ];
 
@@ -94,7 +94,7 @@ const ServiceDetail = () => {
     <>
       <BreadcrumbBanner
         title={data.title}
-        bgImage="https://www.skfdecor.com/designer/images/about/abt-banner.jpg"
+        bgImage="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1200&q=80"
       />
 
       <style>{`
@@ -105,7 +105,7 @@ const ServiceDetail = () => {
         .main_title {
           font-size: 28px;
           font-weight: 700;
-          color: #c6261d;
+          color: #115e3b;
           text-align: center;
           margin-bottom: 40px;
           position: relative;
@@ -132,7 +132,7 @@ const ServiceDetail = () => {
         .sub_title {
           font-size: 20px;
           font-weight: 600;
-          color: #c6261d;
+          color: #115e3b;
           margin: 25px 0 15px 0;
         }
         .img_container img {
@@ -146,7 +146,7 @@ const ServiceDetail = () => {
           justify-content: center;
         }
         .quote_btn {
-          background: #c6261d;
+          background: #115e3b;
           color: #fff;
           padding: 10px 20px;
           font-weight: 600;
@@ -187,7 +187,7 @@ const ServiceDetail = () => {
           transition: 0.3s;
         }
         .callback_btn:hover {
-          background: #c6261d;
+          background: #115e3b;
         }
 
         /* Wall of Fame */
@@ -219,7 +219,7 @@ const ServiceDetail = () => {
         .sec_header {
           font-size: 22px;
           font-weight: 700;
-          color: #c6261d;
+          color: #115e3b;
           margin-bottom: 30px;
           padding-bottom: 10px;
           border-bottom: 1px solid #ddd;
@@ -266,7 +266,7 @@ const ServiceDetail = () => {
           transition: 0.3s;
         }
         .view_btn.active {
-          background: #c6261d;
+          background: #115e3b;
         }
 
         @media (max-width: 767px) {
@@ -343,12 +343,12 @@ const ServiceDetail = () => {
       <section className="wall_of_fame">
         <div className="container mx-auto px-[15px] xl:max-w-[1320px] lg:max-w-[1140px] md:max-w-[720px] sm:max-w-[540px]">
           <h2 className="wall_title">Wall of Fame</h2>
-          <p className="wall_desc">A celebration of brilliance awaits at SKF Decor Pvt. Ltd., where every captured moment reflects our pursuit of luxury and perfection. This showcase brings together prestigious awards, proud achievements, and snapshots of excellence that define our legacy.</p>
+          <p className="wall_desc">A celebration of brilliance awaits at Pak Decores, where every captured moment reflects our pursuit of luxury and perfection. This showcase brings together prestigious awards, proud achievements, and snapshots of excellence that define our legacy.</p>
           
           <div className="flex flex-wrap justify-center gap-2">
-            <img src="https://www.skfdecor.com/uploaded-files/gallery/photos/thumbs/Rithvik-Dhanjani-with-Mr.-Naseem-Khan-in-Industry-Leader-Awards-20229-thumbs-600X400.jpg" alt="Award 1" className="h-[200px] rounded border border-[#ffb703]" />
-            <img src="https://www.skfdecor.com/uploaded-files/gallery/photos/thumbs/SKF-Decor-Received-ILA-202210-thumbs-600X400.jpg" alt="Award 2" className="h-[200px] rounded border border-[#ffb703]" />
-            <img src="https://www.skfdecor.com/uploaded-files/gallery/photos/thumbs/ILA-202211-thumbs-600X400.jpg" alt="Award 3" className="h-[200px] rounded border border-[#ffb703]" />
+            <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=600&h=400&q=80" alt="Award 1" className="h-[200px] rounded border border-[#ffb703]" />
+            <img src="https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=600&h=400&q=80" alt="Award 2" className="h-[200px] rounded border border-[#ffb703]" />
+            <img src="https://images.unsplash.com/photo-1617806118233-18e1db207f62?auto=format&fit=crop&w=600&h=400&q=80" alt="Award 3" className="h-[200px] rounded border border-[#ffb703]" />
           </div>
         </div>
       </section>
@@ -379,7 +379,7 @@ const ServiceDetail = () => {
           </div>
 
           <div className="flex items-center justify-between mt-10 mb-6 border-b border-[#ddd] pb-2">
-            <h2 className="text-[22px] font-bold text-[#c6261d] m-0">All Category Range</h2>
+            <h2 className="text-[22px] font-bold text-[#115e3b] m-0">All Category Range</h2>
             <div className="view_toggle !mb-0">
               <button className={`view_btn ${viewMode === 'grid' ? 'active' : ''}`} onClick={() => setViewMode('grid')}>
                 Grid View
@@ -398,10 +398,10 @@ const ServiceDetail = () => {
                   <div className={`${viewMode === 'list' ? 'w-3/4 pr-4' : ''}`}>
                     <h4 className={`${viewMode === 'list' ? '!mb-2 !mt-0 text-xl' : ''}`}>{cat.title}</h4>
                     <div className={`card_btn_group ${viewMode === 'list' ? '!justify-start !p-0' : ''}`}>
-                      <button className="quote_btn" style={{padding: '8px 20px', fontSize: '13px', background: '#c6261d'}}>
+                      <button className="quote_btn" style={{padding: '8px 20px', fontSize: '13px', background: '#115e3b'}}>
                         Read More
                       </button>
-                      <button className="quote_btn" style={{padding: '8px 20px', fontSize: '13px', background: '#c6261d'}}>
+                      <button className="quote_btn" style={{padding: '8px 20px', fontSize: '13px', background: '#115e3b'}}>
                         Get A Quote
                       </button>
                     </div>

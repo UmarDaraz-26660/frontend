@@ -306,6 +306,142 @@ body {
   from { opacity: 0; transform: translate3d(0, 100%, 0); }
   to { opacity: 1; transform: none; }
 }
+
+/* Hero Slider Mobile Responsiveness */
+@media (max-width: 1024px) {
+  .caption {
+    left: 60px;
+  }
+  .sliderTitle_1 {
+    font-size: 48px;
+  }
+  .sliderTitle_2 {
+    font-size: 42px;
+  }
+  .subTitle_1 {
+    font-size: 15px;
+    letter-spacing: 3px;
+  }
+  .subTitle_1 span {
+    font-size: 60px;
+    top: -45px;
+    letter-spacing: 8px;
+  }
+}
+
+@media (max-width: 768px) {
+  .caption {
+    left: 30px;
+    right: 30px;
+  }
+  .sliderTitle_1 {
+    font-size: 36px;
+  }
+  .sliderTitle_2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+  }
+  .subTitle_1 {
+    font-size: 13px;
+    letter-spacing: 2px;
+  }
+  .subTitle_1 span {
+    font-size: 45px;
+    top: -35px;
+    letter-spacing: 5px;
+  }
+  .readMore_1 {
+    min-width: 120px;
+    height: 42px;
+    line-height: 42px;
+    font-size: 12px;
+    padding: 0 15px 0 12px;
+  }
+  .btn_caret {
+    height: 42px;
+    line-height: 42px;
+    padding: 0 10px;
+    margin-left: 10px;
+  }
+}
+
+@media (max-width: 640px) {
+  .caption {
+    left: 20px;
+    right: 20px;
+  }
+  .sliderTitle_1 {
+    font-size: 28px;
+    margin: 6px 0;
+  }
+  .sliderTitle_2 {
+    font-size: 24px;
+    margin-bottom: 12px;
+  }
+  .subTitle_1 {
+    font-size: 11px;
+    letter-spacing: 2px;
+  }
+  .subTitle_1 span {
+    font-size: 36px;
+    top: -28px;
+    letter-spacing: 4px;
+  }
+  .readMore_1 {
+    min-width: 110px;
+    height: 38px;
+    line-height: 38px;
+    font-size: 11px;
+  }
+  .btn_caret {
+    height: 38px;
+    line-height: 38px;
+    padding: 0 8px;
+    margin-left: 8px;
+  }
+}
+
+@media (max-width: 480px) {
+  .caption {
+    left: 15px;
+    right: 15px;
+  }
+  .sliderTitle_1 {
+    font-size: 22px;
+    margin: 4px 0;
+  }
+  .sliderTitle_2 {
+    font-size: 19px;
+    margin-bottom: 10px;
+  }
+  .subTitle_1 {
+    font-size: 10px;
+    letter-spacing: 1.5px;
+  }
+  .subTitle_1 span {
+    font-size: 28px;
+    top: -22px;
+    letter-spacing: 3px;
+  }
+  .readMore_1 {
+    min-width: 100px;
+    height: 36px;
+    line-height: 36px;
+    font-size: 10px;
+    padding: 0 10px 0 10px;
+  }
+  .btn_caret {
+    height: 36px;
+    line-height: 36px;
+    padding: 0 7px;
+    margin-left: 6px;
+  }
+  .btn_caret svg {
+    width: 12px;
+    height: 12px;
+  }
+}
+
 /* Cloned Custom Classes */
 .title_1 { margin: 0; color: var(--red); font-size: 30px; font-style: normal; font-weight: 700; line-height: 1.25; margin-bottom: 10px; }
 .readMore_2 {

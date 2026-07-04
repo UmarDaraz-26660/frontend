@@ -99,21 +99,21 @@ const Footer = () => {
 
           {/* ABOUT */}
           <div className="lg:col-span-1">
-            <h4 className="text-[#d62828] text-xl font-bold mb-4">
-              About SKF Decor Pvt. Ltd.
+            <h4 className="text-[#115e3b] text-xl font-bold mb-4">
+              About Pak Decores
             </h4>
             <p className="text-sm leading-relaxed mb-6">
-              Established in 2007 in Delhi, India, SKF Decor Pvt.Ltd. has risen
+              Established in 2007 in Lahore, Pakistan, Pak Decores has risen
               to prominence as a premier entity in the market.
             </p>
-            <button className="bg-[#d62828] text-white text-sm px-6 py-2 flex items-center gap-2">
+            <button className="bg-[#115e3b] text-white text-sm px-6 py-2 flex items-center gap-2 hover:bg-[#0b3f27] transition-colors">
               VIEW MORE <span>▶</span>
             </button>
           </div>
 
           {/* USEFUL LINKS */}
           <div>
-            <h4 className="text-[#d62828] text-xl font-bold mb-4">
+            <h4 className="text-[#115e3b] text-xl font-bold mb-4">
               Useful Links
             </h4>
             <ul className="space-y-2 text-sm">
@@ -138,7 +138,7 @@ const Footer = () => {
 
           {/* SOFA SET */}
           <div>
-            <h4 className="text-[#d62828] text-xl font-bold mb-4">
+            <h4 className="text-[#115e3b] text-xl font-bold mb-4">
               Sofa Set
             </h4>
             <ul className="space-y-2 text-sm">
@@ -163,7 +163,7 @@ const Footer = () => {
 
           {/* DINING TABLE */}
           <div>
-            <h4 className="text-[#d62828] text-xl font-bold mb-4">
+            <h4 className="text-[#115e3b] text-xl font-bold mb-4">
               Dining Table
             </h4>
             <ul className="space-y-2 text-sm">
@@ -188,24 +188,24 @@ const Footer = () => {
 
           {/* CONTACT */}
           <div>
-            <h4 className="text-[#d62828] text-xl font-bold mb-4">
+            <h4 className="text-[#115e3b] text-xl font-bold mb-4">
               Contact Us
             </h4>
 
             <p className="font-semibold text-white mb-2">
-              SKF Decor Pvt. Ltd.
+              Pak Decores
             </p>
 
             <div className="flex gap-3 text-sm mb-3">
-              <MapPin size={18} className="text-[#d62828]" />
+              <MapPin size={18} className="text-[#115e3b]" />
               <span>
-                F - 343, Old MB Road, Lado Sarai, New Delhi, Delhi 110030, India
+                Plot 42, Main Boulevard, Gulberg III, Lahore, Pakistan
               </span>
             </div>
 
             <div className="flex gap-3 text-sm mb-3">
-              <Phone size={18} className="text-[#d62828]" />
-              <span>+91-971-808-0807</span>
+              <Phone size={18} className="text-[#115e3b]" />
+              <span>+92-318-492-9544</span>
             </div>
 
             <div className="flex gap-4 mt-4">
@@ -218,7 +218,7 @@ const Footer = () => {
 
         {/* BOTTOM BAR */}
         <div className="border-t border-[#2f353a] mt-10 py-4 text-center text-sm">
-          © {new Date().getFullYear()} SKF Decor Pvt. Ltd. All Rights Reserved.
+          © {new Date().getFullYear()} Pak Decores. All Rights Reserved.
         </div>
 
       </div>

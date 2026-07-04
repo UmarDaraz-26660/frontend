@@ -35,19 +35,19 @@ const FounderProfile = () => {
                 style={{
                   fontSize: '25px',
                   fontWeight: 600,
-                  color: '#d62828',
+                  color: '#115E3B',
                   marginBottom: '20px',
                   textAlign: "center",
                 }}
               >
-                Mr. Naseem Khan
+                Mr. Muhammad Ali
               </h2>
               {[
-                'Mr. Naseem Khan is the Founder of SKF Decor Pvt. Ltd., a premium luxury interior and furniture brand actively operating in India and the UAE.',
+                'Mr. Muhammad Ali is the Founder of Pak Decores, a premium luxury interior and furniture brand actively operating in Pakistan and the UAE.',
                 'With a clear vision and strong industry experience, he has built a solid reputation in the interior and furniture sector. His approach goes beyond design and manufacturing, focusing on creating a complete system where the right people come together to execute large and successful projects.',
                 'He has worked with VVIPs, celebrities, business leaders, and influential personalities across various sectors, which has given him a deep understanding of client expectations, preferences, and decision-making.',
                 'His core strength lies in understanding client needs, building trust, and transforming ideas into successful and impactful luxury projects.',
-                'Mr. Naseem Khan has developed a strong network of designers, manufacturers, and execution partners, enabling SKF Decor to expand rapidly across India and international markets.',
+                'Mr. Muhammad Ali has developed a strong network of designers, manufacturers, and execution partners, enabling Pak Decores to expand rapidly across Pakistan and international markets.',
                 'His goal is not just to deliver projects, but to create spaces that leave a lasting impression and become a complete experience for the client.',
               ].map((text, i) => (
                 <p
@@ -77,9 +77,9 @@ const FounderProfile = () => {
           >
             <div style={{ float: 'right', margin: 0, maxWidth: '455px', width: '100%' }}>
               <img
-                src="https://www.skfdecor.com/uploaded-files/page-images/thumbs/our-founder-thumbs-455X390.jpg"
-                alt="Mr. Naseem Khan"
-                title="Mr. Naseem Khan"
+                src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=600&q=80"
+                alt="Mr. Muhammad Ali"
+                title="Mr. Muhammad Ali"
                 style={{ width: '100%', height: 'auto', display: 'block' }}
               />
             </div>

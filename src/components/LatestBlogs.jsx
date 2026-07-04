@@ -5,17 +5,17 @@ const LatestBlogs = () => {
   const blogs = [
     {
       title: "Which Folding Dining Table Set Manufacturers Offer the Best Blend of Style and Functionality",
-      image: "https://www.skfdecor.com/uploaded-files/blog/images/thumbs/Which-Folding-Dining-Table-Set-Manufacturers-Offer-the-Best-Blend-of-Style-and-Functionality-thumbs-400X254.jpg",
+      image: "https://images.unsplash.com/photo-1617806118233-18e1db207f62?auto=format&fit=crop&w=400&h=254&q=80",
       link: "/blog/which-folding-dining-table-set"
     },
     {
       title: "Exclusive Luxury Sofa Set Trends To Transform Your Main Drawing Room",
-      image: "https://www.skfdecor.com/uploaded-files/blog/images/thumbs/Exclusive-Luxury-Sofa-Set-Trends-To-Transform-Your-Main-Drawing-Room-thumbs-400X254.jpg",
+      image: "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=400&h=254&q=80",
       link: "/blog/exclusive-luxury-sofa-set-trends"
     },
     {
       title: "How To Cleanly Arrange A Living Room Sofa Set Without Crowding Your Space",
-      image: "https://www.skfdecor.com/uploaded-files/blog/images/thumbs/How-To-Cleanly-Arrange-A-Living-Room-Sofa-Set-Without-Crowding-Your-Space-thumbs-400X254.jpg",
+      image: "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=400&h=254&q=80",
       link: "/blog/how-to-cleanly-arrange-a-living-room-sofa-set"
     }
   ];

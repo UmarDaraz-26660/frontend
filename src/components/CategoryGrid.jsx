@@ -4,22 +4,22 @@ import { Link } from 'react-router-dom';
 const categories = [
   {
     name: 'Sofa Set',
-    image: 'https://www.skfdecor.com/uploaded-files/category/images/thumbs/Sofa-Set-thumbs-499X499.jpg',
+    image: 'https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=499&h=499&q=80',
     path: '/sofa-set'
   },
   {
     name: 'Bed',
-    image: 'https://www.skfdecor.com/uploaded-files/category/images/thumbs/Bed-thumbs-499X499.jpg',
+    image: 'https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=499&h=499&q=80',
     path: '/bed'
   },
   {
     name: 'Dining Table',
-    image: 'https://www.skfdecor.com/uploaded-files/category/images/thumbs/Dining-Table-thumbs-499X499.jpg',
+    image: 'https://images.unsplash.com/photo-1617806118233-18e1db207f62?auto=format&fit=crop&w=499&h=499&q=80',
     path: '/dining-table'
   },
   {
     name: 'Wooden Sofa Set',
-    image: 'https://www.skfdecor.com/uploaded-files/category/images/thumbs/Wooden-Sofa-Set-thumbs-499X499.jpg',
+    image: 'https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?auto=format&fit=crop&w=499&h=499&q=80',
     path: '/sofa-set'
   }
 ];

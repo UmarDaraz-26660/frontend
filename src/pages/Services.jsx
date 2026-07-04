@@ -4,34 +4,40 @@ import FooterCTA from '../components/FooterCTA';
 import { Link } from 'react-router-dom';
 
 const Services = () => {
+  // Helper to create URL-friendly slugs
+  const slugify = (text) =>
+    text
+      .toLowerCase()
+      .replace(/[^a-z0-9]+/g, "-")
+      .replace(/(^-|-$)/g, "");
   const services = [
     {
       link: "/interior-designer",
-      image: "https://www.skfdecor.com/uploaded-files/category/images/thumbs/Interior-Designer-thumbs-350X350.webp",
+      image: "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=600&q=80",
       title: "Interior Designer",
-      description: "SKF Decor Pvt. Ltd. helps you transform space into something that is quintessentially yours, into a real reflection of your style and needs. With the distinction of being the Best Interior Designer in Delhi, we take great pride in the fact that we are able to provide individualized design solutions that cater to every taste and requirement, combining contemporary trends with classic appeal."
+      description: "Pak Decores helps you transform space into something that is quintessentially yours, into a real reflection of your style and needs. With the distinction of being the Best Interior Designer in Lahore, we take great pride in the fact that we are able to provide individualized design solutions that cater to every taste and requirement, combining contemporary trends with classic appeal."
     },
     {
       link: "/office-interior-designer",
-      image: "https://www.skfdecor.com/uploaded-files/category/images/thumbs/Office-Interior-Designer-thumbs-350X350.webp",
+      image: "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=600&q=80",
       title: "Office Interior Designer",
-      description: "At SKF Decor Pvt. Ltd., we understand that an office is more than just a workspace—it's a place where ideas flourish, teams collaborate, and productivity thrives. As the Best Office Interior Designer in Delhi, we specialize in creating office interiors that not only reflect your company's values but also meet the specific needs of your business."
+      description: "At Pak Decores, we understand that an office is more than just a workspace—it's a place where ideas flourish, teams collaborate, and productivity thrives. As the Best Office Interior Designer in Lahore, we specialize in creating office interiors that not only reflect your company's values but also meet the specific needs of your business."
     },
     {
       link: "/commercial-interior-designer",
-      image: "https://www.skfdecor.com/uploaded-files/category/images/thumbs/Commercial-Interior-Designer-thumbs-350X350.webp",
+      image: "https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=600&q=80",
       title: "Commercial Interior Designer",
-      description: "SKF Decor Pvt. Ltd. is aware of the fact that a well-designed commercial space, when given careful consideration, has the ability to wow guests, as well as boost productivity and morale, which ultimately leads to improved business outcomes."
+      description: "Pak Decores is aware of the fact that a well-designed commercial space, when given careful consideration, has the ability to wow guests, as well as boost productivity and morale, which ultimately leads to improved business outcomes."
     },
     {
       link: "/apartment-interior-designer",
-      image: "https://www.skfdecor.com/uploaded-files/category/images/thumbs/Apartment-Interior-Designer-thumbs-350X350.webp",
+      image: "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=600&q=80",
       title: "Apartment Interior Designer",
       description: "Transform your apartment into a luxurious and comfortable living space with our expert apartment interior designing services. We focus on maximizing space utility while maintaining an elegant aesthetic."
     },
     {
       link: "/villa-interior-designer",
-      image: "https://www.skfdecor.com/uploaded-files/category/images/thumbs/Villa-Interior-Designer-thumbs-350X350.webp",
+      image: "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=600&q=80",
       title: "Villa Interior Designer",
       description: "Experience grandeur and opulence with our specialized villa interior designing solutions. We bring your dream home to life with sophisticated designs, premium materials, and flawless execution."
     }
@@ -41,7 +47,7 @@ const Services = () => {
     <>
       <BreadcrumbBanner
         title="Services"
-        bgImage="https://www.skfdecor.com/designer/images/about/abt-banner.jpg"
+        bgImage="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1200&q=80"
       />
 
       <style>{`
@@ -60,7 +66,7 @@ const Services = () => {
           padding-bottom: 10px;
         }
         .title_2 span {
-          color: #c6261d;
+          color: #115e3b;
         }
         .title_2:after {
           content: "";
@@ -103,7 +109,7 @@ const Services = () => {
           margin: 0 0 15px 0;
         }
         .tx-bx .title a {
-          color: #c6261d;
+          color: #115e3b;
           font-size: 22px;
           font-weight: 600;
           text-decoration: none;
@@ -126,18 +132,18 @@ const Services = () => {
         .moreBtn {
           display: inline-flex;
           align-items: center;
-          background: #c6261d;
+          background: #115e3b;
           color: #fff;
           padding: 10px 25px;
           font-size: 14px;
           font-weight: 600;
           text-decoration: none;
           transition: 0.3s;
-          border: 1px solid #c6261d;
+          border: 1px solid #115e3b;
         }
         .moreBtn:hover {
           background: transparent;
-          color: #c6261d;
+          color: #115e3b;
         }
         .moreBtn svg {
           margin-right: 8px;
@@ -154,7 +160,7 @@ const Services = () => {
               <div className="service_row flex flex-wrap" key={idx}>
                 {/* Image Column */}
                 <div className="w-full lg:w-1/3 md:w-5/12">
-                  <Link to={service.link}>
+                  <Link to={`/services/${slugify(service.title)}`}>
                     <div className="img_bx">
                       <img src={service.image} alt={service.title} title={service.title} />
                     </div>
@@ -165,7 +171,7 @@ const Services = () => {
                 <div className="w-full lg:w-2/3 md:w-7/12 flex items-center bg-[#f9f9f9]">
                   <div className="tx-bx">
                     <h4 className="title">
-                      <Link to={service.link} title={service.title}>
+                      <Link to={`/services/${slugify(service.title)}`} title={service.title}>
                         {service.title}
                       </Link>
                     </h4>
@@ -173,7 +179,7 @@ const Services = () => {
                       <p>{service.description}</p>
                     </div>
                     <div className="bt_bx">
-                      <Link to={service.link} className="moreBtn" title="Read More">
+                      <Link to={`/services/${slugify(service.title)}`} className="moreBtn" title="Read More">
                         Read More
                       </Link>
                       <button className="moreBtn" title="Get A Quote">

@@ -7,26 +7,26 @@ import 'swiper/css/pagination';
 const Testimonials = () => {
   const testimonials = [
     {
-      text: "\"SKF Decor's Leather Sofa Set redefines luxury. The craftsmanship is impeccable, and the quality is outstanding. It perfectly complements my living room, adding a touch of elegance. I'm extremely satisfied with my purchase and would highly recommend SKF Decor to anyone seeking premium furniture.\"",
-      name: "Rajesh Sharma",
-      location: "Mumbai"
+      text: "\"Pak Decores' Leather Sofa Set redefines luxury. The craftsmanship is impeccable, and the quality is outstanding. It perfectly complements my living room, adding a touch of elegance. I'm extremely satisfied with my purchase and would highly recommend Pak Decores to anyone seeking premium furniture.\"",
+      name: "Faisal Rahman",
+      location: "Karachi"
     },
     {
-      text: "\"The Fabric Sofa from SKF Decor exceeded my expectations. The design is modern yet comfortable, making it a perfect fit for my home. The attention to detail and quality of materials are truly commendable. I'm thrilled with my purchase!\"",
-      name: "Anjali Kapoor",
-      location: "Delhi"
+      text: "\"The Fabric Sofa from Pak Decores exceeded my expectations. The design is modern yet comfortable, making it a perfect fit for my home. The attention to detail and quality of materials are truly commendable. I'm thrilled with my purchase!\"",
+      name: "Ayesha Khan",
+      location: "Lahore"
     },
     {
-      text: "\"The L Shape Sofa Set from SKF Decor is a masterpiece. It fits perfectly into my space, maximizing both style and comfort. The plush cushions and fine upholstery make it an absolute delight. I couldn't be happier with my choice!\"",
-      name: "Rakesh Singhani",
-      location: "Bangalore"
+      text: "\"The L Shape Sofa Set from Pak Decores is a masterpiece. It fits perfectly into my space, maximizing both style and comfort. The plush cushions and fine upholstery make it an absolute delight. I couldn't be happier with my choice!\"",
+      name: "Bilal Ahmed",
+      location: "Islamabad"
     }
   ];
 
   return (
     <div 
       className="testimonials-area float-left w-full m-0 relative py-[80px] bg-cover bg-center bg-no-repeat bg-fixed"
-      style={{ backgroundImage: "url('https://www.skfdecor.com/uploaded-files/banner-image/Sofa-Sets54.webp')" }}
+      style={{ backgroundImage: "url('https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1200&q=80')" }}
     >
       <div className="container mx-auto px-[15px] xl:max-w-[1320px] lg:max-w-[1140px] md:max-w-[720px] sm:max-w-[540px] relative z-10">
         <div className="flex flex-wrap items-center mx-[-15px]">

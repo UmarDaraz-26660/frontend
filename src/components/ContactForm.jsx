@@ -27,7 +27,7 @@ const ContactForm = () => {
   return (
     <div style={{ padding: '35px 0 0 0' }}>
       <style>{`
-        .cf2-heading { font-size: 20px; font-weight: 700; color: #c6261d; margin-bottom: 18px; margin-top: 0; }
+        .cf2-heading { font-size: 20px; font-weight: 700; color: #115e3b; margin-bottom: 18px; margin-top: 0; }
         .cf2-row { display: flex; gap: 12px; margin-bottom: 0; }
         .cf2-col { flex: 1; margin-bottom: 12px; }
         .cf2-col-full { width: 100%; margin-bottom: 12px; }
@@ -38,7 +38,7 @@ const ContactForm = () => {
           outline: none; box-sizing: border-box;
           transition: border-color 0.3s;
         }
-        .cf2-input:focus { border-color: #c6261d; }
+        .cf2-input:focus { border-color: #115e3b; }
         .cf2-input::placeholder { color: #888; }
         .cf2-textarea {
           width: 100%; padding: 10px 12px;
@@ -48,7 +48,7 @@ const ContactForm = () => {
           height: 110px; resize: vertical; line-height: 1.5;
           transition: border-color 0.3s;
         }
-        .cf2-textarea:focus { border-color: #c6261d; }
+        .cf2-textarea:focus { border-color: #115e3b; }
         .cf2-textarea::placeholder { color: #888; }
 
         .cf2-captcha {
@@ -59,7 +59,7 @@ const ContactForm = () => {
           font-size: 14px; color: #555;
           border-radius: 3px;
         }
-        .cf2-captcha input[type="checkbox"] { width: 20px; height: 20px; cursor: pointer; accent-color: #c6261d; }
+        .cf2-captcha input[type="checkbox"] { width: 20px; height: 20px; cursor: pointer; accent-color: #115e3b; }
         .cf2-captcha-logo { display: flex; flex-direction: column; align-items: center; gap: 2px; margin-left: 10px; }
         .cf2-captcha-logo span { font-size: 9px; color: #999; }
 
@@ -68,13 +68,13 @@ const ContactForm = () => {
           display: inline-flex; align-items: center; justify-content: center;
           text-transform: uppercase; font-size: 14px; font-weight: 600;
           font-family: 'Saira', sans-serif;
-          color: #fff; background: #c6261d;
+          color: #fff; background: #115e3b;
           border: none; cursor: pointer;
           position: relative; z-index: 1;
           overflow: hidden; transition: background 0.3s;
           padding: 0 20px;
         }
-        .cf2-submit:hover { background: #a01d15; }
+        .cf2-submit:hover { background: #0b3f27; }
         .cf2-submit:disabled { opacity: 0.7; cursor: not-allowed; }
 
         .cf2-success {

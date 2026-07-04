@@ -9,40 +9,40 @@ const Blogs = () => {
     {
       id: "which-l-shape-sofa-set-designs",
       title: "Which L Shape Sofa Set Designs Are Trending in Modern Homes Right Now",
-      image: "https://www.skfdecor.com/uploaded-files/blog/images/thumbs/Which-L-Shape-Sofa-Set-Designs-Are-Trending-in-Modern-Homes-Right-Now-thumbs-644X370.jpg",
-      thumb: "https://www.skfdecor.com/uploaded-files/blog/images/thumbs/Which-L-Shape-Sofa-Set-Designs-Are-Trending-in-Modern-Homes-Right-Now-thumbs-400X254.jpg",
-      excerpt: "The L Shape Sofa Set is having a genuine moment in modern Indian homes, and designers like those at SKF Decor...",
+      image: "https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?auto=format&fit=crop&w=644&h=370&q=80",
+      thumb: "https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?auto=format&fit=crop&w=400&h=254&q=80",
+      excerpt: "The L Shape Sofa Set is having a genuine moment in modern Pakistani homes, and designers like those at Pak Decores...",
       latestExcerpt: "The L Shape Sofa Set is having a genuine moment in..."
     },
     {
       id: "which-folding-dining-table-set",
       title: "Which Folding Dining Table Set Manufacturers Offer the Best Blend of Style and Functionality",
-      image: "https://www.skfdecor.com/uploaded-files/blog/images/thumbs/Which-Folding-Dining-Table-Set-Manufacturers-Offer-the-Best-Blend-of-Style-and-Functionality-thumbs-644X370.jpg",
-      thumb: "https://www.skfdecor.com/uploaded-files/blog/images/thumbs/Which-Folding-Dining-Table-Set-Manufacturers-Offer-the-Best-Blend-of-Style-and-Functionality-thumbs-400X254.jpg",
+      image: "https://images.unsplash.com/photo-1617806118233-18e1db207f62?auto=format&fit=crop&w=644&h=370&q=80",
+      thumb: "https://images.unsplash.com/photo-1617806118233-18e1db207f62?auto=format&fit=crop&w=400&h=254&q=80",
       excerpt: "Buying furniture for a home involves more trade-offs and considerations. And folding dining tables have become an essential piece for homes that are...",
       latestExcerpt: "Buying furniture for a home involves more trade-of..."
     },
     {
       id: "exclusive-luxury-sofa-set-trends",
       title: "Exclusive Luxury Sofa Set Trends To Transform Your Main Drawing Room",
-      image: "https://www.skfdecor.com/uploaded-files/blog/images/thumbs/Exclusive-Luxury-Sofa-Set-Trends-To-Transform-Your-Main-Drawing-Room-thumbs-644X370.jpg",
-      thumb: "https://www.skfdecor.com/uploaded-files/blog/images/thumbs/Exclusive-Luxury-Sofa-Set-Trends-To-Transform-Your-Main-Drawing-Room-thumbs-400X254.jpg",
+      image: "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=644&h=370&q=80",
+      thumb: "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=400&h=254&q=80",
       excerpt: "If you want to transform a standard drawing room into an extraordinary space, a luxury sofa set is a must-have piece...",
       latestExcerpt: "If you want to transform a standard drawing room i..."
     },
     {
       id: "how-to-cleanly-arrange-a-living-room-sofa-set",
       title: "How To Cleanly Arrange A Living Room Sofa Set Without Crowding Your Space",
-      image: "https://www.skfdecor.com/uploaded-files/blog/images/thumbs/How-To-Cleanly-Arrange-A-Living-Room-Sofa-Set-Without-Crowding-Your-Space-thumbs-644X370.jpg",
-      thumb: "https://www.skfdecor.com/uploaded-files/blog/images/thumbs/How-To-Cleanly-Arrange-A-Living-Room-Sofa-Set-Without-Crowding-Your-Space-thumbs-400X254.jpg",
+      image: "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=644&h=370&q=80",
+      thumb: "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=400&h=254&q=80",
       excerpt: "If you want to create a layout that feels balanced, welcoming, and easy to move around in without feeling overly cluttered, this guide is for you...",
       latestExcerpt: "If you want to create a layout that feels balanced..."
     },
     {
       id: "the-smarter-way-to-fit-a-new-sofa-set-in-a-small-space",
       title: "The Smarter Way To Fit A New Sofa Set In A Small Space",
-      image: "https://www.skfdecor.com/uploaded-files/blog/images/thumbs/The-Smarter-Way-To-Fit-A-New-Sofa-Set-In-A-Small-Space-thumbs-644X370.jpg",
-      thumb: "https://www.skfdecor.com/uploaded-files/blog/images/thumbs/The-Smarter-Way-To-Fit-A-New-Sofa-Set-In-A-Small-Space-thumbs-400X254.jpg",
+      image: "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=644&h=370&q=80",
+      thumb: "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=400&h=254&q=80",
       excerpt: "Fitting a new sofa into a small living room can feel like a daunting task, but it doesn't have to be with careful planning and...",
       latestExcerpt: "Fitting a new sofa into a small living room can fe..."
     }
@@ -52,7 +52,7 @@ const Blogs = () => {
     <>
       <BreadcrumbBanner
         title="Blogs"
-        bgImage="https://www.skfdecor.com/designer/images/about/abt-banner.jpg"
+        bgImage="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1200&q=80"
       />
 
       <style>{`
@@ -71,7 +71,7 @@ const Blogs = () => {
           padding-bottom: 10px;
         }
         .title_2 span {
-          color: #c6261d;
+          color: #115e3b;
         }
         .title_2:after {
           content: "";
@@ -101,7 +101,7 @@ const Blogs = () => {
           margin: 0 0 15px 0;
         }
         .blog-details h3 a {
-          color: #c6261d;
+          color: #115e3b;
           font-size: 18px;
           font-weight: 600;
           text-decoration: none;
@@ -119,7 +119,7 @@ const Blogs = () => {
         }
         .read-more {
           display: inline-block;
-          background: #c6261d;
+          background: #115e3b;
           color: #fff;
           padding: 8px 20px;
           font-size: 14px;
@@ -147,7 +147,7 @@ const Blogs = () => {
           padding-bottom: 15px;
         }
         .sideBar h3 span {
-          color: #c6261d;
+          color: #115e3b;
         }
         
         .blog-1 {
@@ -185,7 +185,7 @@ const Blogs = () => {
           transition: 0.3s;
         }
         .blog-1 .blog-details h4 a:hover {
-          color: #c6261d;
+          color: #115e3b;
         }
         .blog-1 .blog-details p {
           color: #777;

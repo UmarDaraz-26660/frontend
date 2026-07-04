@@ -12,44 +12,35 @@ const HeroSlider = () => {
 
   const slides = [
     {
-      image: "https://www.skfdecor.com/uploaded-files/banner-image/Luxury-Furniture-Manufacturer30.jpg",
-    },
-    {
-      image: "https://www.skfdecor.com/uploaded-files/banner-image/Most-Trusted-Furniture-Manufacturer-&-Interior-Service-Provider-in-India51.jpg",
-    },
-    {
-      image: "https://www.skfdecor.com/uploaded-files/banner-image/International-Business-Award-202303.webp",
-    },
-    {
-      image: "https://www.skfdecor.com/uploaded-files/banner-image/Designer-Beds41.webp",
-      subTitle: <>Designer Beds by SKF <span>Luxury </span></>,
+      image: "https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=1600&q=80",
+      subTitle: <>Designer Beds by Pak Decores <span>Luxury </span></>,
       sliderTitle1: "Bedtime Comfort",
       sliderTitle2: <><span>Designed</span> for You</>,
       link: "/bed",
     },
     {
-      image: "https://www.skfdecor.com/uploaded-files/banner-image/Smart-Bed25.webp",
-      subTitle: <>Designer Beds by SKF <span>Luxury </span></>,
+      image: "https://images.unsplash.com/photo-1540518614846-7eded433c457?auto=format&fit=crop&w=1600&q=80",
+      subTitle: <>Designer Beds by Pak Decores <span>Luxury </span></>,
       sliderTitle1: "Bedtime Comfort",
       sliderTitle2: <><span>Designed</span> for You</>,
       link: "/smart-bed",
     },
     {
-      image: "https://www.skfdecor.com/uploaded-files/banner-image/Sofa-Sets54.webp",
-      subTitle: <>Sofa Sets by SKF <span>Luxury </span></>,
+      image: "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1600&q=80",
+      subTitle: <>Sofa Sets by Pak Decores <span>Luxury </span></>,
       sliderTitle1: "Your Imagination",
       sliderTitle2: <>Our <span>Sofa Creations</span></>,
       link: "/sofa-set",
     },
     {
-      image: "https://www.skfdecor.com/uploaded-files/banner-image/Interior-Designer47.webp",
+      image: "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1600&q=80",
       subTitle: <>Interior Designer <span> Leading </span></>,
       sliderTitle1: "Your Space",
       sliderTitle2: <>Our <span>Artistry</span></>,
       link: "/interior-designer",
     },
     {
-      image: "https://www.skfdecor.com/uploaded-files/banner-image/Sofa-Set40.webp",
+      image: "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1600&q=80",
       subTitle: <>Interior Designer<span>Leading </span></>,
       sliderTitle1: "Your Space",
       sliderTitle2: <>Our <span>Artistry</span></>,
@@ -77,7 +68,7 @@ const HeroSlider = () => {
             swiper.navigation.update();
           }
         }}
-        className="w-full h-[700px] homeSlider"
+        className="w-full h-[400px] sm:h-[500px] md:h-[600px] lg:h-[700px] homeSlider"
       >
         {slides.map((slide, index) => (
           <SwiperSlide key={index}>
@@ -118,16 +109,16 @@ const HeroSlider = () => {
       </Swiper>
 
       {/* Navigation Buttons */}
-      <div className="absolute bottom-10 right-10 z-30 flex">
+      <div className="absolute bottom-5 right-5 sm:bottom-10 sm:right-10 z-30 flex">
         <button
           ref={prevRef}
-          className="w-[45px] h-[45px] bg-white text-black flex items-center justify-center hover:bg-[#c6261d] hover:text-white transition-colors duration-300 mr-[55px] shadow"
+          className="w-[36px] h-[36px] sm:w-[45px] sm:h-[45px] bg-white text-black flex items-center justify-center hover:bg-[#115e3b] hover:text-white transition-colors duration-300 mr-[45px] sm:mr-[55px] shadow text-sm sm:text-base"
         >
           ❮
         </button>
         <button
           ref={nextRef}
-          className="w-[45px] h-[45px] bg-white text-black flex items-center justify-center hover:bg-[#c6261d] hover:text-white transition-colors duration-300 absolute right-0 shadow"
+          className="w-[36px] h-[36px] sm:w-[45px] sm:h-[45px] bg-white text-black flex items-center justify-center hover:bg-[#115e3b] hover:text-white transition-colors duration-300 absolute right-0 shadow text-sm sm:text-base"
         >
           ❯
         </button>

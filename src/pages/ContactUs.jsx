@@ -9,8 +9,8 @@ import FooterCTA from '../components/FooterCTA';
 const MapSection = () => (
   <div style={{ float: 'left', width: '100%', lineHeight: 0 }}>
     <iframe
-      title="SKF Decor Pvt. Ltd. Location"
-      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3506.2985577474506!2d77.18502!3d28.52493!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390ce1cf3e2b3bc3%3A0x6b834f7e65929d77!2sSKF%20Decor%20Pvt.%20Ltd.!5e0!3m2!1sen!2sin!4v1691000000000"
+      title="Pak Decores Location"
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3401.597148906981!2d74.3468512!3d31.5074211!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3919045a27863bf7%3A0xb30de15814bfb2cb!2sGulberg%20III%2C%20Lahore%2C%20Pakistan!5e0!3m2!1sen!2s!4v1691000000000"
       width="100%"
       height="420"
       style={{ border: 0, display: 'block', width: '100%' }}
@@ -27,8 +27,8 @@ const ContactUs = () => {
       {/* 1. Banner */}
       <BreadcrumbBanner
         title="Contact Us"
-        bannerTitle="SKF Decor Pvt. Ltd."
-        bgImage="https://www.skfdecor.com/designer/images/contact-banner.jpg"
+        bannerTitle="Pak Decores"
+        bgImage="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1200&q=80"
       />
 
       {/* 2. Contact Info + Form — two columns, same section */}

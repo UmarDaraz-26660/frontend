@@ -48,20 +48,20 @@ const FooterCTA = () => {
       <div className="max-w-[1320px] mx-auto px-4 py-4 flex flex-col md:flex-row items-center justify-between">
         
         <h4 className="text-white text-lg font-semibold tracking-wide">
-          Best Furniture Manufacturers In Delhi
+          Best Furniture Manufacturers In Pakistan
         </h4>
 
         <div className="flex items-center gap-4 mt-3 md:mt-0">
           <a
-            href="tel:+919718080807"
+            href="tel:+923184929544"
             className="flex items-center gap-2 text-white text-sm font-medium"
           >
-            📞 Call us: +91-971-808-0807
+            📞 Call us: +92-318-492-9544
           </a>
 
           <span className="text-gray-400 text-sm">Or</span>
 
-          <button className="bg-[#d62828] text-white text-sm font-semibold px-6 py-2 flex items-center gap-2 hover:bg-[#b91f1f] transition">
+          <button className="bg-[#115e3b] text-white text-sm font-semibold px-6 py-2 flex items-center gap-2 hover:bg-[#0b3f27] transition hover:scale-105 duration-300">
             GET A QUOTE
             <span className="bg-black/20 px-2 py-1">▶</span>
           </button>

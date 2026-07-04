@@ -38,13 +38,13 @@ const ProductCarousel = ({ title, description, items, theme = 'light' }) => {
               >
                 {items.map((item, index) => (
                   <SwiperSlide key={index}>
-                    <Link to={item.link} className="block" title={`${item.name} in Delhi`}>
+                    <Link to={item.link} className="block" title={`${item.name} in Lahore`}>
                       <div className="c_bx">
                         <div className="img_bx aspect-square">
                           <img 
                             src={item.image} 
-                            alt={`${item.name} in Delhi`} 
-                            title={`${item.name} in Delhi`}
+                            alt={`${item.name} in Lahore`} 
+                            title={`${item.name} in Lahore`}
                             loading="lazy"
                           />
                         </div>
