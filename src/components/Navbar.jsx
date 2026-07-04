@@ -1,8 +1,10 @@
 import React, { useState, useEffect } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { FaBars, FaTimes, FaSearch } from "react-icons/fa";
+import { useQuote } from "../context/QuoteContext";
 
 const Navbar = () => {
+  const { openQuoteModal } = useQuote();
   const [mobileOpen, setMobileOpen] = useState(false);
   const [sticky, setSticky] = useState(false);
   const location = useLocation();
@@ -272,13 +274,13 @@ const Navbar = () => {
                   </li>
 
                   <li className="ml-[7px] mr-[5px]">
-                    <a
-                      href="/vendors"
-                      className="inline-block relative z-[1] bg-[#115e3b] text-white font-medium px-[11px] py-[6px] rounded-[2px] shadow-[0_1px_4px_rgba(0,0,0,0.1)] text-[15px] capitalize overflow-hidden transition-all duration-400 group border-none outline-none"
+                    <button
+                      onClick={() => openQuoteModal('Vendor Application')}
+                      className="inline-block relative z-[1] bg-[#115e3b] text-white font-medium px-[11px] py-[6px] rounded-[2px] shadow-[0_1px_4px_rgba(0,0,0,0.1)] text-[15px] capitalize overflow-hidden transition-all duration-400 group border-none outline-none cursor-pointer"
                     >
                       <div className="absolute top-[-20px] left-[-20px] h-[50px] w-[50px] bg-white/15 rounded-full transition-all duration-400 group-hover:h-[200%] group-hover:w-[200%] group-hover:rounded-none z-[-1]"></div>
                       Apply for Vendors
-                    </a>
+                    </button>
                   </li>
                 </ul>
               </div>

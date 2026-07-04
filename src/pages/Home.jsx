@@ -1,4 +1,5 @@
 import React, { useEffect, useRef } from 'react';
+import { Link } from 'react-router-dom';
 import HeroSlider from '../components/HeroSlider';
 import ProductCarousel from '../components/ProductCarousel';
 import FeaturesGrid from '../components/FeaturesGrid';
@@ -105,13 +106,13 @@ const Home = () => {
 
                   <p>We specialize in both residential and commercial interiors. You'll find our custom work breathing life into elegant homes, busy cafés, high-end salons, corporate offices and luxury jewellery showrooms. While we proudly serve clients all over Pakistan, our footprint is expanding globally. We are actively taking on projects and delivering luxury interiors across <strong>Dubai, Abu Dhabi, the wider UAE, and other international markets</strong>.</p>
                 </div>
-                <a href="/about-us" className="readMore_2 has-caret group" title="View More">
+                <Link to="/about-us" className="readMore_2 has-caret group" title="View More">
                   View More <span className="btn_caret">
                     <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
                       <path d="m12.14 8.753-5.482 4.796c-.646.566-1.658.106-1.658-.753V3.204a1 1 0 0 1 1.659-.753l5.48 4.796a1 1 0 0 1 0 1.506z"></path>
                     </svg>
                   </span>
-                </a>
+                </Link>
               </div>
             </div>
           </div>
