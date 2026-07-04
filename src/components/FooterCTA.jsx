@@ -41,8 +41,10 @@
 
 
 import React from "react";
+import { useQuote } from "../context/QuoteContext";
 
 const FooterCTA = () => {
+  const { openQuoteModal } = useQuote();
   return (
     <section className="bg-[#2a2f33] border-b border-[#3a3f44]">
       <div className="max-w-[1320px] mx-auto px-4 py-4 flex flex-col md:flex-row items-center justify-between">
@@ -61,7 +63,10 @@ const FooterCTA = () => {
 
           <span className="text-gray-400 text-sm">Or</span>
 
-          <button className="bg-[#115e3b] text-white text-sm font-semibold px-6 py-2 flex items-center gap-2 hover:bg-[#0b3f27] transition hover:scale-105 duration-300">
+          <button 
+            onClick={() => openQuoteModal('General Inquiry')}
+            className="bg-[#115e3b] text-white text-sm font-semibold px-6 py-2 flex items-center gap-2 hover:bg-[#0b3f27] transition hover:scale-105 duration-300 border-none cursor-pointer"
+          >
             GET A QUOTE
             <span className="bg-black/20 px-2 py-1">▶</span>
           </button>
