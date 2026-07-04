@@ -10,47 +10,47 @@ import Footer from '../components/Footer';
 
 const Home = () => {
   const sofaSets = [
-    { name: 'Living Room Sofa Set', image: 'https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=263&q=80', link: '/living-room-sofa-set' },
-    { name: 'Luxury Sofa Set', image: 'https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=263&q=80', link: '/luxury-sofa-set' },
-    { name: 'Wooden Sofa Set', image: 'https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?auto=format&fit=crop&w=263&q=80', link: '/wooden-sofa-set' },
-    { name: 'U Shaped Sofa Set', image: 'https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?auto=format&fit=crop&w=263&q=80', link: '/u-shaped-sofa-set' },
-    { name: 'Modern Sofa Set', image: 'https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=263&q=80', link: '/modern-sofa-set' },
-    { name: 'Leather Sofa Set', image: 'https://images.unsplash.com/photo-1540518614846-7eded433c457?auto=format&fit=crop&w=263&q=80', link: '/leather-sofa-set' },
-    { name: 'Royal Sofa Set', image: 'https://images.unsplash.com/photo-1618219908412-a29a1bb7b86e?auto=format&fit=crop&w=263&q=80', link: '/royal-sofa-set' },
-    { name: 'Fabric Sofa', image: 'https://images.unsplash.com/photo-1550581190-9c1c48d21d6c?auto=format&fit=crop&w=263&q=80', link: '/fabric-sofa' },
+    { name: 'Living Room Sofa Set', image: 'https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=263&q=80', link: '/sofa-set/living-room-sofa-set' },
+    { name: 'Luxury Sofa Set', image: 'https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=263&q=80', link: '/sofa-set/luxury-sofa-set' },
+    { name: 'Wooden Sofa Set', image: 'https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?auto=format&fit=crop&w=263&q=80', link: '/sofa-set/wooden-sofa-set' },
+    { name: 'U Shaped Sofa Set', image: 'https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?auto=format&fit=crop&w=263&q=80', link: '/sofa-set/u-shaped-sofa-set' },
+    { name: 'Modern Sofa Set', image: 'https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=263&q=80', link: '/sofa-set/modern-sofa-set' },
+    { name: 'Leather Sofa Set', image: 'https://images.unsplash.com/photo-1540518614846-7eded433c457?auto=format&fit=crop&w=263&q=80', link: '/sofa-set/leather-sofa-set' },
+    { name: 'Royal Sofa Set', image: 'https://images.unsplash.com/photo-1618219908412-a29a1bb7b86e?auto=format&fit=crop&w=263&q=80', link: '/sofa-set/royal-sofa-set' },
+    { name: 'Fabric Sofa', image: 'https://images.unsplash.com/photo-1550581190-9c1c48d21d6c?auto=format&fit=crop&w=263&q=80', link: '/sofa-set/fabric-sofa' },
   ];
 
   const interiorServices = [
-    { name: 'Villa Interior Designer', image: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=263&q=80', link: '/villa-interior-designer' },
-    { name: 'Living Room Interior Designer', image: 'https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=263&q=80', link: '/living-room-interior-designer' },
-    { name: 'Jewellery Shop Interior Designing', image: 'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=263&q=80', link: '/jewellery-shop-interior-designing' },
-    { name: 'Cafe Interior Designing', image: 'https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=263&q=80', link: '/cafe-interior-designing' },
-    { name: 'Showroom Interior Designing', image: 'https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=263&q=80', link: '/showroom-interior-designing' },
-    { name: 'Commercial Interior Designing', image: 'https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=263&q=80', link: '/commercial-interior-designing' },
-    { name: 'Office Interior Designing', image: 'https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=263&q=80', link: '/office-interior-designing' },
-    { name: 'Hotel Interior Designing', image: 'https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=263&q=80', link: '/hotel-interior-designing' },
+    { name: 'Villa Interior Designer', image: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=263&q=80', link: '/services/villa-interior-designer' },
+    { name: 'Living Room Interior Designer', image: 'https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=263&q=80', link: '/services/living-room-interior-designer' },
+    { name: 'Jewellery Shop Interior Designing', image: 'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=263&q=80', link: '/services/jewellery-shop-interior-designing' },
+    { name: 'Cafe Interior Designing', image: 'https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=263&q=80', link: '/services/cafe-interior-designing' },
+    { name: 'Showroom Interior Designing', image: 'https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=263&q=80', link: '/services/showroom-interior-designing' },
+    { name: 'Commercial Interior Designing', image: 'https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=263&q=80', link: '/services/commercial-interior-designing' },
+    { name: 'Office Interior Designing', image: 'https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=263&q=80', link: '/services/office-interior-designing' },
+    { name: 'Hotel Interior Designing', image: 'https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=263&q=80', link: '/services/hotel-interior-designing' },
   ];
 
   const beds = [
-    { name: 'Queen Size Bed', image: 'https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=263&q=80', link: '/queen-size-bed' },
-    { name: 'Smart Bed', image: 'https://images.unsplash.com/photo-1540518614846-7eded433c457?auto=format&fit=crop&w=263&q=80', link: '/smart-bed' },
-    { name: 'Multifunctional Bed', image: 'https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=263&q=80', link: '/multifunctional-bed' },
-    { name: 'Luxury Bed', image: 'https://images.unsplash.com/photo-1540518614846-7eded433c457?auto=format&fit=crop&w=263&q=80', link: '/luxury-bed' },
-    { name: 'Carved Bed', image: 'https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=263&q=80', link: '/carved-bed' },
-    { name: 'King Size Bed', image: 'https://images.unsplash.com/photo-1540518614846-7eded433c457?auto=format&fit=crop&w=263&q=80', link: '/king-size-bed' },
-    { name: 'Modern Bed', image: 'https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=263&q=80', link: '/modern-bed' },
-    { name: 'Bedroom Furniture', image: 'https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=263&q=80', link: '/bedroom-furniture' },
+    { name: 'Queen Size Bed', image: 'https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=263&q=80', link: '/bed/queen-size-bed' },
+    { name: 'Smart Bed', image: 'https://images.unsplash.com/photo-1540518614846-7eded433c457?auto=format&fit=crop&w=263&q=80', link: '/bed/smart-bed' },
+    { name: 'Multifunctional Bed', image: 'https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=263&q=80', link: '/bed/multifunctional-bed' },
+    { name: 'Luxury Bed', image: 'https://images.unsplash.com/photo-1540518614846-7eded433c457?auto=format&fit=crop&w=263&q=80', link: '/bed/luxury-bed' },
+    { name: 'Carved Bed', image: 'https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=263&q=80', link: '/bed/carved-bed' },
+    { name: 'King Size Bed', image: 'https://images.unsplash.com/photo-1540518614846-7eded433c457?auto=format&fit=crop&w=263&q=80', link: '/bed/king-size-bed' },
+    { name: 'Modern Bed', image: 'https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=263&q=80', link: '/bed/modern-bed' },
+    { name: 'Bedroom Furniture', image: 'https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=263&q=80', link: '/bed/bedroom-furniture' },
   ];
 
   const diningTables = [
-    { name: 'Dining Room Table', image: 'https://images.unsplash.com/photo-1617806118233-18e1db207f62?auto=format&fit=crop&w=263&q=80', link: '/dining-room-table' },
-    { name: 'Dining Table Set', image: 'https://images.unsplash.com/photo-1577140917170-285929fb55b7?auto=format&fit=crop&w=263&q=80', link: '/dining-table-set' },
-    { name: 'Round Dining Table', image: 'https://images.unsplash.com/photo-1530018607912-eff2daa1bac4?auto=format&fit=crop&w=263&q=80', link: '/round-dining-table' },
-    { name: 'Antique Dining Table', image: 'https://images.unsplash.com/photo-1577140917170-285929fb55b7?auto=format&fit=crop&w=263&q=80', link: '/antique-dining-table' },
-    { name: 'Square Dining Table', image: 'https://images.unsplash.com/photo-1617806118233-18e1db207f62?auto=format&fit=crop&w=263&q=80', link: '/square-dining-table' },
-    { name: 'Marble Dining Table', image: 'https://images.unsplash.com/photo-1530018607912-eff2daa1bac4?auto=format&fit=crop&w=263&q=80', link: '/marble-dining-table' },
-    { name: 'Carved Dining Table', image: 'https://images.unsplash.com/photo-1577140917170-285929fb55b7?auto=format&fit=crop&w=263&q=80', link: '/carved-dining-table' },
-    { name: 'Oval Dining Table', image: 'https://images.unsplash.com/photo-1530018607912-eff2daa1bac4?auto=format&fit=crop&w=263&q=80', link: '/oval-dining-table' },
+    { name: 'Dining Room Table', image: 'https://images.unsplash.com/photo-1617806118233-18e1db207f62?auto=format&fit=crop&w=263&q=80', link: '/dining-table/dining-room-table' },
+    { name: 'Dining Table Set', image: 'https://images.unsplash.com/photo-1577140917170-285929fb55b7?auto=format&fit=crop&w=263&q=80', link: '/dining-table/dining-table-set' },
+    { name: 'Round Dining Table', image: 'https://images.unsplash.com/photo-1530018607912-eff2daa1bac4?auto=format&fit=crop&w=263&q=80', link: '/dining-table/round-dining-table' },
+    { name: 'Antique Dining Table', image: 'https://images.unsplash.com/photo-1577140917170-285929fb55b7?auto=format&fit=crop&w=263&q=80', link: '/dining-table/antique-dining-table' },
+    { name: 'Square Dining Table', image: 'https://images.unsplash.com/photo-1617806118233-18e1db207f62?auto=format&fit=crop&w=263&q=80', link: '/dining-table/square-dining-table' },
+    { name: 'Marble Dining Table', image: 'https://images.unsplash.com/photo-1530018607912-eff2daa1bac4?auto=format&fit=crop&w=263&q=80', link: '/dining-table/marble-dining-table' },
+    { name: 'Carved Dining Table', image: 'https://images.unsplash.com/photo-1577140917170-285929fb55b7?auto=format&fit=crop&w=263&q=80', link: '/dining-table/carved-dining-table' },
+    { name: 'Oval Dining Table', image: 'https://images.unsplash.com/photo-1530018607912-eff2daa1bac4?auto=format&fit=crop&w=263&q=80', link: '/dining-table/oval-dining-table' },
   ];
 
   const welcomeRef = useRef(null);
