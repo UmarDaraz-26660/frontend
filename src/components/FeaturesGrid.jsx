@@ -52,8 +52,8 @@ const FeaturesGrid = () => {
           </div>
           <div className="flex flex-wrap items-center mx-[-15px]">
             
-            <div className="w-full lg:w-1/2 px-[15px] order-1 lg:order-2">
-              <div className="img-center-frame">
+            <div className="w-full lg:w-1/2 px-[15px] order-1 lg:order-2 mb-8 lg:mb-0">
+              <div className="img-center-frame pb-6 lg:pb-[35px]">
                 <img 
                   src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=500&q=80" 
                   className="luxury-main-img" 

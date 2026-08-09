@@ -12,6 +12,54 @@ const CompanyIntro = () => {
         boxSizing: 'border-box',
       }}
     >
+      <style>{`
+        .company-intro-row {
+          display: flex;
+          flex-wrap: wrap;
+          gap: 0;
+        }
+        .company-intro-img-col {
+          width: 41.6667%;
+          padding-right: 15px;
+          box-sizing: border-box;
+          flex-shrink: 0;
+        }
+        .company-intro-text-col {
+          width: 58.3333%;
+          padding-left: 15px;
+          box-sizing: border-box;
+          flex-shrink: 0;
+        }
+
+        @media (max-width: 767px) {
+          .company-intro-img-col {
+            width: 100%;
+            padding-right: 0;
+            margin-bottom: 25px;
+          }
+          .company-intro-text-col {
+            width: 100%;
+            padding-left: 0;
+          }
+          .company-intro-text-col h1 {
+            font-size: 20px !important;
+          }
+          .company-intro-scroll {
+            max-height: none !important;
+            overflow-y: visible !important;
+          }
+        }
+
+        @media (min-width: 768px) and (max-width: 991px) {
+          .company-intro-img-col {
+            width: 40%;
+          }
+          .company-intro-text-col {
+            width: 60%;
+          }
+        }
+      `}</style>
+
       <div
         style={{
           maxWidth: '1320px',
@@ -21,16 +69,9 @@ const CompanyIntro = () => {
           overflow: 'hidden',
         }}
       >
-        <div style={{ display: 'flex', flexWrap: 'wrap', gap: 0 }}>
-          {/* Left: Image — col-lg-5 */}
-          <div
-            style={{
-              width: '41.6667%',
-              paddingRight: '15px',
-              boxSizing: 'border-box',
-              flexShrink: 0,
-            }}
-          >
+        <div className="company-intro-row">
+          {/* Left: Image */}
+          <div className="company-intro-img-col">
             <img
               src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=800&q=80"
               alt="Luxury Interior & Furniture Brand in Pakistan & UAE"
@@ -39,15 +80,8 @@ const CompanyIntro = () => {
             />
           </div>
 
-          {/* Right: Content — col-lg-7 */}
-          <div
-            style={{
-              width: '58.3333%',
-              paddingLeft: '15px',
-              boxSizing: 'border-box',
-              flexShrink: 0,
-            }}
-          >
+          {/* Right: Content */}
+          <div className="company-intro-text-col">
             <div style={{ padding: '0 15px' }}>
               <h1
                 style={{
@@ -62,6 +96,7 @@ const CompanyIntro = () => {
               </h1>
 
               <div
+                className="company-intro-scroll"
                 style={{
                   maxHeight: '340px',
                   overflowY: 'auto',
@@ -72,7 +107,7 @@ const CompanyIntro = () => {
                 {[
                   'Pak Decores is a premium luxury interior and furniture brand, actively operating in Lahore (Pakistan) and the (UAE).',
                   'We are not limited to furniture manufacturing or interior designing alone; we create a complete system where an idea is transformed into a successful and impactful space.',
-                  'We work on projects such as homes, cafes, salons, jewellery showrooms, offices, and hotels, where every design is crafted not just for aesthetics but with a deep understanding of the client\'s needs, brand value, and overall experience.',
+                  "We work on projects such as homes, cafes, salons, jewellery showrooms, offices, and hotels, where every design is crafted not just for aesthetics but with a deep understanding of the client's needs, brand value, and overall experience.",
                   'Over the years, Pak Decores has built a strong and impressive portfolio, including work for VIPs, politicians, executives, and celebrities. Our experience covers luxury, modern, and classic style interior and customized furniture projects across homes, villas, commercial spaces, hotels, jewellery showrooms, and salons. We have successfully served more than 7000 clients.',
                   'Our journey has been recognized with several prestigious awards, reflecting our commitment to quality and trust.',
                   'The biggest strength of Pak Decores lies in its strong network of designers, manufacturers, and execution partners, enabling us to deliver every project professionally, on time, and with superior quality.',

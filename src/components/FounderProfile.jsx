@@ -11,6 +11,63 @@ const FounderProfile = () => {
         boxSizing: 'border-box',
       }}
     >
+      <style>{`
+        .founder-row {
+          display: flex;
+          flex-wrap: wrap;
+          align-items: center;
+        }
+        .founder-text-col {
+          width: 58.3333%;
+          padding-right: 15px;
+          box-sizing: border-box;
+          flex-shrink: 0;
+        }
+        .founder-img-col {
+          width: 41.6667%;
+          padding-left: 15px;
+          box-sizing: border-box;
+          flex-shrink: 0;
+        }
+        .founder-img-inner {
+          float: right;
+          margin: 0;
+          max-width: 455px;
+          width: 100%;
+        }
+
+        @media (max-width: 767px) {
+          .founder-row {
+            flex-direction: column-reverse;
+          }
+          .founder-text-col {
+            width: 100%;
+            padding-right: 0;
+            margin-top: 20px;
+          }
+          .founder-img-col {
+            width: 100%;
+            padding-left: 0;
+          }
+          .founder-img-inner {
+            float: none;
+            max-width: 100%;
+          }
+          .founder-text-col h2 {
+            font-size: 20px !important;
+          }
+        }
+
+        @media (min-width: 768px) and (max-width: 991px) {
+          .founder-text-col {
+            width: 55%;
+          }
+          .founder-img-col {
+            width: 45%;
+          }
+        }
+      `}</style>
+
       <div
         style={{
           maxWidth: '1320px',
@@ -20,16 +77,9 @@ const FounderProfile = () => {
           overflow: 'hidden',
         }}
       >
-        <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center' }}>
-          {/* Left: Text — col-xl-7 */}
-          <div
-            style={{
-              width: '58.3333%',
-              paddingRight: '15px',
-              boxSizing: 'border-box',
-              flexShrink: 0,
-            }}
-          >
+        <div className="founder-row">
+          {/* Left: Text */}
+          <div className="founder-text-col">
             <div>
               <h2
                 style={{
@@ -37,7 +87,7 @@ const FounderProfile = () => {
                   fontWeight: 600,
                   color: '#115E3B',
                   marginBottom: '20px',
-                  textAlign: "center",
+                  textAlign: 'center',
                 }}
               >
                 Mr. Muhammad Ali
@@ -66,16 +116,9 @@ const FounderProfile = () => {
             </div>
           </div>
 
-          {/* Right: Image — col-xl-5 */}
-          <div
-            style={{
-              width: '41.6667%',
-              paddingLeft: '15px',
-              boxSizing: 'border-box',
-              flexShrink: 0,
-            }}
-          >
-            <div style={{ float: 'right', margin: 0, maxWidth: '455px', width: '100%' }}>
+          {/* Right: Image */}
+          <div className="founder-img-col">
+            <div className="founder-img-inner">
               <img
                 src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=600&q=80"
                 alt="Mr. Muhammad Ali"

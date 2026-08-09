@@ -47,13 +47,13 @@ const FooterCTA = () => {
   const { openQuoteModal } = useQuote();
   return (
     <section className="bg-[#2a2f33] border-b border-[#3a3f44]">
-      <div className="max-w-[1320px] mx-auto px-4 py-4 flex flex-col md:flex-row items-center justify-between">
+      <div className="max-w-[1320px] mx-auto px-4 py-4 flex flex-col md:flex-row items-center justify-between footer-cta-inner">
         
         <h4 className="text-white text-lg font-semibold tracking-wide">
           Best Furniture Manufacturers In Pakistan
         </h4>
 
-        <div className="flex items-center gap-4 mt-3 md:mt-0">
+        <div className="flex items-center gap-4 mt-3 md:mt-0 footer-cta-actions">
           <a
             href="tel:+923184929544"
             className="flex items-center gap-2 text-white text-sm font-medium"

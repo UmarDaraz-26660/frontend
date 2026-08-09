@@ -91,7 +91,7 @@ const BreadcrumbBanner = ({ title, bannerTitle, bgImage }) => {
     <>
       {/* Banner */}
       <section
-        className="relative w-full overflow-hidden"
+        className="relative w-full overflow-hidden breadcrumb-banner-section"
         style={{
           height: "350px",
           backgroundImage: `url(${bgImage})`,

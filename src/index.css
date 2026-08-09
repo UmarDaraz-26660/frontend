@@ -490,6 +490,14 @@ body {
 .img-center-frame { position: relative; padding: 15px; z-index: 1; }
 .luxury-main-img { width: 100%; border-top-left-radius: 300px; border-top-right-radius: 300px; border-bottom-left-radius: 10px; border-bottom-right-radius: 10px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); object-fit: cover; }
 .quote-banner { position: absolute; bottom: -20px; left: 50%; transform: translateX(-50%); background: linear-gradient(90deg, var(--dark-red), var(--red)); color: #fff; padding: 25px 20px; border-radius: 8px; width: calc(100% + 20px); box-shadow: 0 10px 20px rgba(198,38,29,0.3); z-index: 2; text-align: center; }
+
+/* FeaturesGrid mobile fix — prevent quote-banner overflow and reorder columns */
+@media (max-width: 767px) {
+  .quote-banner { position: static; transform: none; left: auto; bottom: auto; width: 100%; border-radius: 8px; margin-top: 15px; }
+  .img-center-frame { padding: 15px 15px 0; }
+  .feat-card .title4 { font-size: 16px; }
+  .quote-banner .quote { font-size: 15px; }
+}
 .quote-banner .quote { font-size: 18px; font-weight: 600; font-style: italic; margin: 0; line-height: 1.5; text-shadow: 1px 1px 2px rgba(0,0,0,0.2); }
 
 .services_feature { float: left; width: 100%; padding: 40px 0; background: #fff; border-top: 1px solid #eee; border-bottom: 1px solid #eee; }
@@ -552,3 +560,20 @@ body {
 .footer-link::before { content: '›'; position: absolute; left: 0; top: 50%; transform: translateY(-50%) translateX(-10px); opacity: 0; color: #d62828; transition: all 0.3s ease; font-size: 1.2rem; font-weight: bold; }
 .footer-link:hover { padding-left: 14px; color: #d62828; }
 .footer-link:hover::before { opacity: 1; transform: translateY(-50%) translateX(0); }
+
+/* Company Profile Page – Mobile Responsiveness Extras */
+@media (max-width: 767px) {
+  /* BreadcrumbBanner: allow banner to shrink with content on very small screens */
+  .breadcrumb-banner-section { height: auto !important; min-height: 200px; padding: 60px 15px; }
+
+  /* FooterCTA: stack call + button below the heading on mobile */
+  .footer-cta-inner { flex-direction: column !important; text-align: center; gap: 12px !important; }
+  .footer-cta-inner h4 { margin-bottom: 0; }
+  .footer-cta-actions { flex-wrap: wrap; justify-content: center; }
+
+  /* AwardsGallery subtitle padding */
+  .awards_subtitle { padding: 0 10px; }
+
+  /* Testimonials: full-width on mobile */
+  .testimonials-area { padding: 50px 0 !important; background-attachment: scroll !important; }
+}
