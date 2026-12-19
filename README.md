@@ -1,16 +1,36 @@
-# React + Vite
+# Pak Decores — Business Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A business website for Pak Decores, a luxury interior and furniture brand, presenting its collections, services and company story with a polished, responsive design.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Home, About, Blog, Photo Gallery and Video pages
+- Furniture and interior collection showcases
+- Responsive layout for mobile, tablet and desktop
+- Component-based React frontend with Tailwind CSS styling
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+| Layer | Technologies |
+|---|---|
+| Frontend | React, Vite, JavaScript |
+| Styling | Tailwind CSS |
+| Tooling | ESLint, PostCSS |
 
-## Expanding the ESLint configuration
+## Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+npm install
+npm run dev
+```
+
+To build for production:
+
+```bash
+npm run build
+```
+
+## Author
+
+**Umar Daraz** — Full Stack Developer
+Portfolio: https://umardaraz.vercel.app · GitHub: https://github.com/UmarDaraz-26660 · LinkedIn: https://linkedin.com/in/umar-daraz-97a343384
